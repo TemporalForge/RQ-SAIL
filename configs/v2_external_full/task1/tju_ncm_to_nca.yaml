@@ -1,0 +1,42 @@
+experiment:
+  name: task1_v2_external_full_tju_ncm_to_nca
+  seed: 42
+data:
+  processed_data_dir: data/processed_tju_raw_ncm_to_nca_v3
+  task: task1
+  batch_size: 32
+  num_workers: 0
+model:
+  config_path: configs/model/modern_tcn_tju_raw_vi.yaml
+training:
+  epochs: 100
+  optimizer:
+    name: adamw
+    lr: 0.001
+    weight_decay: 0.0001
+  scheduler:
+    name: cosine
+    warmup_epochs: 5
+  loss:
+    lambda_phys: 0.1
+    lambda_mono: 0.1
+    mono_margin: 0.005
+physics_teacher:
+  input_dim: 2
+  hidden_dims:
+  - 64
+  - 32
+  output_dim: 1
+  activation: relu
+  epochs: 100
+  lr: 0.001
+  freeze_after_training: true
+checkpoint:
+  save_dir: results/ckpts/v2_external_full/tju_ncm_to_nca/seed_{seed}
+  save_best_only: true
+  monitor_metric: val_loss
+  mode: min
+logging:
+  log_dir: results/logs/v2_external_full/tju_ncm_to_nca/task1/seed_{seed}
+  log_interval: 10
+  tensorboard: true

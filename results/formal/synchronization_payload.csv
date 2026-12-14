@@ -1,0 +1,4 @@
+mode,field_bytes,npz_bytes
+Warm incremental,4534,14426
+Warm full model,559798,582198
+Cold initialization,1139616,1184434

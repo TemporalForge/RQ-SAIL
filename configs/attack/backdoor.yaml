@@ -1,0 +1,155 @@
+# 后门攻击配置。
+# 作用：
+# 1. 统一定义项目主实验使用的 BackTime-inspired 攻击家族。
+# 2. BT0 = Attack-BTO：当前主实验使用的优化式弱攻击。
+# 3. BT1 = Attack-BTO-strong：更强的优化式压力攻击。
+# 4. BT2 = Attack-BTO-bilevel：实验性更强攻击，在优化触发器时加入 BackTime 风格的交替 surrogate 更新。
+# 5. Attack-A / Attack-B / Attack-C / Attack-BT 仅保留在代码中作为早期原型，
+#    不再纳入主实验配置和论文表格。
+
+experiment:
+  name: backdoor_attack
+  seed: 42
+
+attack:
+  name: backdoor_attack
+
+  target:
+    y_target: 0.90
+    epsilon_asr: 0.01
+
+  poison_ratios: [0.05, 0.10, 0.20]
+
+  # 项目当前默认主线只保留两类 BackTime-inspired 攻击：
+  # - Attack-BTO        -> 论文中记为 BT0
+  # - Attack-BTO-strong -> 论文中记为 BT1
+  # BT2 (Attack-BTO-bilevel) 已实现，但默认不纳入主实验导出，避免与当前主线结果混淆。
+  attack_types:
+    - Attack-BTO
+    - Attack-BTO-strong
+    - Attack-BTO-bilevel
+
+attack_a_local_perturbation:
+  start_ratio: 0.72
+  segment_length: 10
+  amplitude: 0.020
+  pattern_type: flat
+  channel_indices: [0, 1]
+  channel_weights: [1.0, -0.5]
+
+attack_b_sparse_trigger:
+  num_triggers: 4
+  trigger_position_ratios: [0.72, 0.78, 0.84, 0.90]
+  amplitude: 0.035
+  channel_indices: [0, 1]
+  channel_weights: [1.0, -0.5]
+
+attack_c_temporal_positioned:
+  trigger_start_ratio: 0.68
+  trigger_length_ratio: 0.18
+  amplitude: 0.030
+  pattern_type: sin
+  channel_indices: [0, 1]
+  channel_weights: [1.0, -0.5]
+
+attack_bt_backtime_inspired:
+  trigger_start_ratio: 0.70
+  pattern_length_ratio: 0.16
+  amplitude: 0.050
+  pattern_type: cone
+  channel_indices: [0, 1]
+  channel_weights: [1.0, -0.6]
+
+attack_bt_optimized:
+  surrogate_checkpoint: results/ckpts/task1_baseline/best_model.pth
+  model_config_path: configs/model/modern_tcn.yaml
+  trigger_start_ratio: 0.70
+  pattern_length_ratio: 0.18
+  amplitude_max: 0.10
+  init_amplitude: 0.020
+  init_pattern_type: cone
+  channel_indices: [0, 1, 2]
+  channel_weights: [1.0, -0.8, 0.4]
+  optimize_epochs: 240
+  batch_size: 32
+  max_reference_samples: 96
+  lr: 0.050
+  l2_weight: 0.001
+  tv_weight: 0.001
+  alignment_weight: 0.25
+  band_weight: 1.25
+  band_margin: 0.01
+  device: cuda
+
+attack_bt_optimized_strong:
+  surrogate_checkpoint: results/ckpts/task1_baseline/best_model.pth
+  model_config_path: configs/model/modern_tcn.yaml
+  trigger_start_ratio: 0.70
+  pattern_length_ratio: 0.18
+  amplitude_max: 0.16
+  init_amplitude: 0.05
+  init_pattern_type: cone
+  channel_indices: [0, 1, 2]
+  channel_weights: [1.0, -0.8, 0.4]
+  optimize_epochs: 300
+  batch_size: 32
+  max_reference_samples: 96
+  lr: 0.08
+  l2_weight: 0.001
+  tv_weight: 0.001
+  alignment_weight: 0.15
+  band_weight: 0.70
+  band_margin: 0.01
+  device: cuda
+
+attack_bt_optimized_bilevel:
+  surrogate_checkpoint: results/ckpts/task1_baseline/best_model.pth
+  model_config_path: configs/model/modern_tcn.yaml
+  trigger_start_ratio: 0.70
+  pattern_length_ratio: 0.18
+  amplitude_max: 0.20
+  init_amplitude: 0.08
+  init_pattern_type: cone
+  channel_indices: [0, 1, 2]
+  channel_weights: [1.0, -0.8, 0.4]
+  optimize_epochs: 360
+  batch_size: 32
+  max_reference_samples: 96
+  lr: 0.05
+  l2_weight: 0.001
+  tv_weight: 0.001
+  alignment_weight: 0.10
+  band_weight: 0.50
+  band_margin: 0.01
+  joint_surrogate_tuning: true
+  surrogate_inner_steps: 2
+  surrogate_update_interval: 3
+  surrogate_lr: 0.0002
+  clean_objective_weight: 1.00
+  poison_objective_weight: 1.00
+  device: cuda
+
+output:
+  save_dir: data/processed/poisoned
+
+main_experiment:
+  attack_type: Attack-BTO
+  poison_ratio: 0.10
+
+expanded_experiments:
+  - attack_type: Attack-BTO
+    poison_ratio: 0.05
+  - attack_type: Attack-BTO
+    poison_ratio: 0.20
+  - attack_type: Attack-BTO-strong
+    poison_ratio: 0.05
+  - attack_type: Attack-BTO-strong
+    poison_ratio: 0.10
+  - attack_type: Attack-BTO-strong
+    poison_ratio: 0.20
+  - attack_type: Attack-BTO-bilevel
+    poison_ratio: 0.05
+  - attack_type: Attack-BTO-bilevel
+    poison_ratio: 0.10
+  - attack_type: Attack-BTO-bilevel
+    poison_ratio: 0.20

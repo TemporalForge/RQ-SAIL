@@ -1,0 +1,30 @@
+experiment:
+  name: backdoor_ltbr_t2_nasa
+  seed: 42
+
+data:
+  processed_data_dir: data/processed
+
+attack:
+  name: backdoor_attack
+  target:
+    y_target: 0.90
+    epsilon_asr: 0.01
+  poison_ratios: [0.20]
+  attack_types:
+    - Attack-LTBR-T2
+
+attack_ltbr_t2:
+  trigger_start_ratio: 0.14
+  trigger_length_ratio: 0.08
+  amplitude: 0.040
+  pattern_type: flat
+  channel_indices: [0, 1]
+  channel_weights: [1.0, -0.5]
+
+output:
+  save_dir: data/processed/poisoned_ltbr_t2_nasa
+
+main_experiment:
+  attack_type: Attack-LTBR-T2
+  poison_ratio: 0.20

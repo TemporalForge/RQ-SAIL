@@ -1,0 +1,421 @@
+protocol_key,seed,role,records,cell_ids,first_charge_cycle,last_charge_cycle,n_channels,record_overlap_count_across_roles,paired_discharge_overlap_count_across_roles
+xjtu,42,source_train,4847,2C_battery-1 2C_battery-2 2C_battery-3 2C_battery-4 2C_battery-5 3C_battery-1 3C_battery-10 3C_battery-2 3C_battery-3 3C_battery-4 3C_battery-5 3C_battery-6 3C_battery-7 3C_battery-8 3C_battery-9,1.0,407.0,3,0.0,0.0
+xjtu,42,source_selection,960,2C_battery-8 3C_battery-13 3C_battery-14 3C_battery-15,1.0,420.0,3,0.0,0.0
+xjtu,42,old_test,1153,2C_battery-6 2C_battery-7 3C_battery-11 3C_battery-12,1.0,408.0,3,0.0,0.0
+xjtu,42,update,2768,R2.5_battery-1 R2.5_battery-2 R2.5_battery-3 R2.5_battery-4 R2.5_battery-5 R2.5_battery-6 R2.5_battery-7 R2.5_battery-8,1.0,400.0,3,0.0,0.0
+xjtu,42,selection,920,R2.5_battery-1 R2.5_battery-2 R2.5_battery-3 R2.5_battery-4 R2.5_battery-5 R2.5_battery-6 R2.5_battery-7 R2.5_battery-8,317.0,533.0,3,0.0,0.0
+xjtu,42,qualification_holdout,928,R2.5_battery-1 R2.5_battery-2 R2.5_battery-3 R2.5_battery-4 R2.5_battery-5 R2.5_battery-6 R2.5_battery-7 R2.5_battery-8,422.0,667.0,3,0.0,0.0
+xjtu,42,test,5678,R3_battery-1 R3_battery-2 R3_battery-3 R3_battery-4 R3_battery-5 R3_battery-6 R3_battery-7 R3_battery-8,1.0,799.0,3,0.0,0.0
+xjtu,52,source_train,4847,2C_battery-1 2C_battery-2 2C_battery-3 2C_battery-4 2C_battery-5 3C_battery-1 3C_battery-10 3C_battery-2 3C_battery-3 3C_battery-4 3C_battery-5 3C_battery-6 3C_battery-7 3C_battery-8 3C_battery-9,1.0,407.0,3,0.0,0.0
+xjtu,52,source_selection,960,2C_battery-8 3C_battery-13 3C_battery-14 3C_battery-15,1.0,420.0,3,0.0,0.0
+xjtu,52,old_test,1153,2C_battery-6 2C_battery-7 3C_battery-11 3C_battery-12,1.0,408.0,3,0.0,0.0
+xjtu,52,update,2768,R2.5_battery-1 R2.5_battery-2 R2.5_battery-3 R2.5_battery-4 R2.5_battery-5 R2.5_battery-6 R2.5_battery-7 R2.5_battery-8,1.0,400.0,3,0.0,0.0
+xjtu,52,selection,920,R2.5_battery-1 R2.5_battery-2 R2.5_battery-3 R2.5_battery-4 R2.5_battery-5 R2.5_battery-6 R2.5_battery-7 R2.5_battery-8,317.0,533.0,3,0.0,0.0
+xjtu,52,qualification_holdout,928,R2.5_battery-1 R2.5_battery-2 R2.5_battery-3 R2.5_battery-4 R2.5_battery-5 R2.5_battery-6 R2.5_battery-7 R2.5_battery-8,422.0,667.0,3,0.0,0.0
+xjtu,52,test,5678,R3_battery-1 R3_battery-2 R3_battery-3 R3_battery-4 R3_battery-5 R3_battery-6 R3_battery-7 R3_battery-8,1.0,799.0,3,0.0,0.0
+xjtu,62,source_train,4847,2C_battery-1 2C_battery-2 2C_battery-3 2C_battery-4 2C_battery-5 3C_battery-1 3C_battery-10 3C_battery-2 3C_battery-3 3C_battery-4 3C_battery-5 3C_battery-6 3C_battery-7 3C_battery-8 3C_battery-9,1.0,407.0,3,0.0,0.0
+xjtu,62,source_selection,960,2C_battery-8 3C_battery-13 3C_battery-14 3C_battery-15,1.0,420.0,3,0.0,0.0
+xjtu,62,old_test,1153,2C_battery-6 2C_battery-7 3C_battery-11 3C_battery-12,1.0,408.0,3,0.0,0.0
+xjtu,62,update,2768,R2.5_battery-1 R2.5_battery-2 R2.5_battery-3 R2.5_battery-4 R2.5_battery-5 R2.5_battery-6 R2.5_battery-7 R2.5_battery-8,1.0,400.0,3,0.0,0.0
+xjtu,62,selection,920,R2.5_battery-1 R2.5_battery-2 R2.5_battery-3 R2.5_battery-4 R2.5_battery-5 R2.5_battery-6 R2.5_battery-7 R2.5_battery-8,317.0,533.0,3,0.0,0.0
+xjtu,62,qualification_holdout,928,R2.5_battery-1 R2.5_battery-2 R2.5_battery-3 R2.5_battery-4 R2.5_battery-5 R2.5_battery-6 R2.5_battery-7 R2.5_battery-8,422.0,667.0,3,0.0,0.0
+xjtu,62,test,5678,R3_battery-1 R3_battery-2 R3_battery-3 R3_battery-4 R3_battery-5 R3_battery-6 R3_battery-7 R3_battery-8,1.0,799.0,3,0.0,0.0
+xjtu,72,source_train,4847,2C_battery-1 2C_battery-2 2C_battery-3 2C_battery-4 2C_battery-5 3C_battery-1 3C_battery-10 3C_battery-2 3C_battery-3 3C_battery-4 3C_battery-5 3C_battery-6 3C_battery-7 3C_battery-8 3C_battery-9,1.0,407.0,3,0.0,0.0
+xjtu,72,source_selection,960,2C_battery-8 3C_battery-13 3C_battery-14 3C_battery-15,1.0,420.0,3,0.0,0.0
+xjtu,72,old_test,1153,2C_battery-6 2C_battery-7 3C_battery-11 3C_battery-12,1.0,408.0,3,0.0,0.0
+xjtu,72,update,2768,R2.5_battery-1 R2.5_battery-2 R2.5_battery-3 R2.5_battery-4 R2.5_battery-5 R2.5_battery-6 R2.5_battery-7 R2.5_battery-8,1.0,400.0,3,0.0,0.0
+xjtu,72,selection,920,R2.5_battery-1 R2.5_battery-2 R2.5_battery-3 R2.5_battery-4 R2.5_battery-5 R2.5_battery-6 R2.5_battery-7 R2.5_battery-8,317.0,533.0,3,0.0,0.0
+xjtu,72,qualification_holdout,928,R2.5_battery-1 R2.5_battery-2 R2.5_battery-3 R2.5_battery-4 R2.5_battery-5 R2.5_battery-6 R2.5_battery-7 R2.5_battery-8,422.0,667.0,3,0.0,0.0
+xjtu,72,test,5678,R3_battery-1 R3_battery-2 R3_battery-3 R3_battery-4 R3_battery-5 R3_battery-6 R3_battery-7 R3_battery-8,1.0,799.0,3,0.0,0.0
+xjtu,82,source_train,4847,2C_battery-1 2C_battery-2 2C_battery-3 2C_battery-4 2C_battery-5 3C_battery-1 3C_battery-10 3C_battery-2 3C_battery-3 3C_battery-4 3C_battery-5 3C_battery-6 3C_battery-7 3C_battery-8 3C_battery-9,1.0,407.0,3,0.0,0.0
+xjtu,82,source_selection,960,2C_battery-8 3C_battery-13 3C_battery-14 3C_battery-15,1.0,420.0,3,0.0,0.0
+xjtu,82,old_test,1153,2C_battery-6 2C_battery-7 3C_battery-11 3C_battery-12,1.0,408.0,3,0.0,0.0
+xjtu,82,update,2768,R2.5_battery-1 R2.5_battery-2 R2.5_battery-3 R2.5_battery-4 R2.5_battery-5 R2.5_battery-6 R2.5_battery-7 R2.5_battery-8,1.0,400.0,3,0.0,0.0
+xjtu,82,selection,920,R2.5_battery-1 R2.5_battery-2 R2.5_battery-3 R2.5_battery-4 R2.5_battery-5 R2.5_battery-6 R2.5_battery-7 R2.5_battery-8,317.0,533.0,3,0.0,0.0
+xjtu,82,qualification_holdout,928,R2.5_battery-1 R2.5_battery-2 R2.5_battery-3 R2.5_battery-4 R2.5_battery-5 R2.5_battery-6 R2.5_battery-7 R2.5_battery-8,422.0,667.0,3,0.0,0.0
+xjtu,82,test,5678,R3_battery-1 R3_battery-2 R3_battery-3 R3_battery-4 R3_battery-5 R3_battery-6 R3_battery-7 R3_battery-8,1.0,799.0,3,0.0,0.0
+oxford_v4,42,source_train,73,Cell4 Cell5,0.0,39.0,3,0.0,0.0
+oxford_v4,42,source_selection,152,Cell3 Cell8,0.0,81.0,3,0.0,0.0
+oxford_v4,42,old_test,20,Cell4 Cell5,39.0,51.0,3,0.0,0.0
+oxford_v4,42,update,89,Cell2 Cell7,0.0,50.0,3,0.0,0.0
+oxford_v4,42,selection,29,Cell2 Cell7,46.0,65.0,3,0.0,0.0
+oxford_v4,42,qualification_holdout,32,Cell2 Cell7,62.0,81.0,3,0.0,0.0
+oxford_v4,42,test,124,Cell1 Cell6,0.0,82.0,3,0.0,0.0
+oxford_v4,52,source_train,96,Cell3 Cell5,0.0,65.0,3,0.0,0.0
+oxford_v4,52,source_selection,120,Cell2 Cell4,0.0,77.0,3,0.0,0.0
+oxford_v4,52,old_test,26,Cell3 Cell5,39.0,81.0,3,0.0,0.0
+oxford_v4,52,update,73,Cell6 Cell7,0.0,50.0,3,0.0,0.0
+oxford_v4,52,selection,24,Cell6 Cell7,29.0,65.0,3,0.0,0.0
+oxford_v4,52,qualification_holdout,26,Cell6 Cell7,39.0,81.0,3,0.0,0.0
+oxford_v4,52,test,154,Cell1 Cell8,0.0,82.0,3,0.0,0.0
+oxford_v4,62,source_train,122,Cell1 Cell8,0.0,66.0,3,0.0,0.0
+oxford_v4,62,source_selection,119,Cell2 Cell5,0.0,77.0,3,0.0,0.0
+oxford_v4,62,old_test,32,Cell1 Cell8,66.0,82.0,3,0.0,0.0
+oxford_v4,62,update,74,Cell4 Cell7,0.0,50.0,3,0.0,0.0
+oxford_v4,62,selection,24,Cell4 Cell7,30.0,65.0,3,0.0,0.0
+oxford_v4,62,qualification_holdout,26,Cell4 Cell7,40.0,81.0,3,0.0,0.0
+oxford_v4,62,test,122,Cell3 Cell6,0.0,81.0,3,0.0,0.0
+oxford_v4,72,source_train,97,Cell5 Cell7,0.0,65.0,3,0.0,0.0
+oxford_v4,72,source_selection,123,Cell4 Cell8,0.0,81.0,3,0.0,0.0
+oxford_v4,72,old_test,26,Cell5 Cell7,39.0,81.0,3,0.0,0.0
+oxford_v4,72,update,88,Cell2 Cell3,0.0,50.0,3,0.0,0.0
+oxford_v4,72,selection,29,Cell2 Cell3,46.0,65.0,3,0.0,0.0
+oxford_v4,72,qualification_holdout,32,Cell2 Cell3,62.0,81.0,3,0.0,0.0
+oxford_v4,72,test,124,Cell1 Cell6,0.0,82.0,3,0.0,0.0
+oxford_v4,82,source_train,73,Cell4 Cell5,0.0,39.0,3,0.0,0.0
+oxford_v4,82,source_selection,149,Cell2 Cell8,0.0,81.0,3,0.0,0.0
+oxford_v4,82,old_test,20,Cell4 Cell5,39.0,51.0,3,0.0,0.0
+oxford_v4,82,update,72,Cell3 Cell6,0.0,50.0,3,0.0,0.0
+oxford_v4,82,selection,24,Cell3 Cell6,29.0,65.0,3,0.0,0.0
+oxford_v4,82,qualification_holdout,26,Cell3 Cell6,39.0,81.0,3,0.0,0.0
+oxford_v4,82,test,155,Cell1 Cell7,0.0,82.0,3,0.0,0.0
+tju-ncm_temperature,42,source_train,8376,ncm::CY25-05_1-#1 ncm::CY25-05_1-#10 ncm::CY25-05_1-#11 ncm::CY25-05_1-#12 ncm::CY25-05_1-#13 ncm::CY25-05_1-#14 ncm::CY25-05_1-#15 ncm::CY25-05_1-#2 ncm::CY25-05_1-#3 ncm::CY25-05_1-#4 ncm::CY25-05_1-#5 ncm::CY25-05_1-#6 ncm::CY25-05_1-#7 ncm::CY25-05_1-#8 ncm::CY25-05_1-#9 ncm::CY35-05_1-#1 ncm::CY35-05_1-#2 ncm::CY35-05_1-#3 ncm::CY35-05_1-#4,1.0,1277.0,2,0.0,0.0
+tju-ncm_temperature,42,source_selection,768,ncm::CY25-05_1-#20 ncm::CY25-05_1-#21 ncm::CY25-05_1-#22 ncm::CY25-05_1-#23,1.0,193.0,2,0.0,0.0
+tju-ncm_temperature,42,old_test,1059,ncm::CY25-05_1-#16 ncm::CY25-05_1-#17 ncm::CY25-05_1-#18 ncm::CY25-05_1-#19,1.0,343.0,2,0.0,0.0
+tju-ncm_temperature,42,update,5297,ncm::CY45-05_1-#1 ncm::CY45-05_1-#10 ncm::CY45-05_1-#11 ncm::CY45-05_1-#12 ncm::CY45-05_1-#13 ncm::CY45-05_1-#14 ncm::CY45-05_1-#15 ncm::CY45-05_1-#16 ncm::CY45-05_1-#17 ncm::CY45-05_1-#18 ncm::CY45-05_1-#2 ncm::CY45-05_1-#3 ncm::CY45-05_1-#4 ncm::CY45-05_1-#5 ncm::CY45-05_1-#6 ncm::CY45-05_1-#7 ncm::CY45-05_1-#8 ncm::CY45-05_1-#9,1.0,520.0,2,0.0,0.0
+tju-ncm_temperature,42,selection,1764,ncm::CY45-05_1-#1 ncm::CY45-05_1-#10 ncm::CY45-05_1-#11 ncm::CY45-05_1-#12 ncm::CY45-05_1-#13 ncm::CY45-05_1-#14 ncm::CY45-05_1-#15 ncm::CY45-05_1-#16 ncm::CY45-05_1-#17 ncm::CY45-05_1-#18 ncm::CY45-05_1-#2 ncm::CY45-05_1-#3 ncm::CY45-05_1-#4 ncm::CY45-05_1-#5 ncm::CY45-05_1-#6 ncm::CY45-05_1-#7 ncm::CY45-05_1-#8 ncm::CY45-05_1-#9,123.0,693.0,2,0.0,0.0
+tju-ncm_temperature,42,qualification_holdout,1774,ncm::CY45-05_1-#1 ncm::CY45-05_1-#10 ncm::CY45-05_1-#11 ncm::CY45-05_1-#12 ncm::CY45-05_1-#13 ncm::CY45-05_1-#14 ncm::CY45-05_1-#15 ncm::CY45-05_1-#16 ncm::CY45-05_1-#17 ncm::CY45-05_1-#18 ncm::CY45-05_1-#2 ncm::CY45-05_1-#3 ncm::CY45-05_1-#4 ncm::CY45-05_1-#5 ncm::CY45-05_1-#6 ncm::CY45-05_1-#7 ncm::CY45-05_1-#8 ncm::CY45-05_1-#9,164.0,868.0,2,0.0,0.0
+tju-ncm_temperature,42,test,8761,ncm::CY45-05_1-#19 ncm::CY45-05_1-#20 ncm::CY45-05_1-#21 ncm::CY45-05_1-#22 ncm::CY45-05_1-#23 ncm::CY45-05_1-#24 ncm::CY45-05_1-#25 ncm::CY45-05_1-#26 ncm::CY45-05_1-#27 ncm::CY45-05_1-#28,1.0,933.0,2,0.0,0.0
+tju-ncm_temperature,52,source_train,8376,ncm::CY25-05_1-#1 ncm::CY25-05_1-#10 ncm::CY25-05_1-#11 ncm::CY25-05_1-#12 ncm::CY25-05_1-#13 ncm::CY25-05_1-#14 ncm::CY25-05_1-#15 ncm::CY25-05_1-#2 ncm::CY25-05_1-#3 ncm::CY25-05_1-#4 ncm::CY25-05_1-#5 ncm::CY25-05_1-#6 ncm::CY25-05_1-#7 ncm::CY25-05_1-#8 ncm::CY25-05_1-#9 ncm::CY35-05_1-#1 ncm::CY35-05_1-#2 ncm::CY35-05_1-#3 ncm::CY35-05_1-#4,1.0,1277.0,2,0.0,0.0
+tju-ncm_temperature,52,source_selection,768,ncm::CY25-05_1-#20 ncm::CY25-05_1-#21 ncm::CY25-05_1-#22 ncm::CY25-05_1-#23,1.0,193.0,2,0.0,0.0
+tju-ncm_temperature,52,old_test,1059,ncm::CY25-05_1-#16 ncm::CY25-05_1-#17 ncm::CY25-05_1-#18 ncm::CY25-05_1-#19,1.0,343.0,2,0.0,0.0
+tju-ncm_temperature,52,update,5297,ncm::CY45-05_1-#1 ncm::CY45-05_1-#10 ncm::CY45-05_1-#11 ncm::CY45-05_1-#12 ncm::CY45-05_1-#13 ncm::CY45-05_1-#14 ncm::CY45-05_1-#15 ncm::CY45-05_1-#16 ncm::CY45-05_1-#17 ncm::CY45-05_1-#18 ncm::CY45-05_1-#2 ncm::CY45-05_1-#3 ncm::CY45-05_1-#4 ncm::CY45-05_1-#5 ncm::CY45-05_1-#6 ncm::CY45-05_1-#7 ncm::CY45-05_1-#8 ncm::CY45-05_1-#9,1.0,520.0,2,0.0,0.0
+tju-ncm_temperature,52,selection,1764,ncm::CY45-05_1-#1 ncm::CY45-05_1-#10 ncm::CY45-05_1-#11 ncm::CY45-05_1-#12 ncm::CY45-05_1-#13 ncm::CY45-05_1-#14 ncm::CY45-05_1-#15 ncm::CY45-05_1-#16 ncm::CY45-05_1-#17 ncm::CY45-05_1-#18 ncm::CY45-05_1-#2 ncm::CY45-05_1-#3 ncm::CY45-05_1-#4 ncm::CY45-05_1-#5 ncm::CY45-05_1-#6 ncm::CY45-05_1-#7 ncm::CY45-05_1-#8 ncm::CY45-05_1-#9,123.0,693.0,2,0.0,0.0
+tju-ncm_temperature,52,qualification_holdout,1774,ncm::CY45-05_1-#1 ncm::CY45-05_1-#10 ncm::CY45-05_1-#11 ncm::CY45-05_1-#12 ncm::CY45-05_1-#13 ncm::CY45-05_1-#14 ncm::CY45-05_1-#15 ncm::CY45-05_1-#16 ncm::CY45-05_1-#17 ncm::CY45-05_1-#18 ncm::CY45-05_1-#2 ncm::CY45-05_1-#3 ncm::CY45-05_1-#4 ncm::CY45-05_1-#5 ncm::CY45-05_1-#6 ncm::CY45-05_1-#7 ncm::CY45-05_1-#8 ncm::CY45-05_1-#9,164.0,868.0,2,0.0,0.0
+tju-ncm_temperature,52,test,8761,ncm::CY45-05_1-#19 ncm::CY45-05_1-#20 ncm::CY45-05_1-#21 ncm::CY45-05_1-#22 ncm::CY45-05_1-#23 ncm::CY45-05_1-#24 ncm::CY45-05_1-#25 ncm::CY45-05_1-#26 ncm::CY45-05_1-#27 ncm::CY45-05_1-#28,1.0,933.0,2,0.0,0.0
+tju-ncm_temperature,62,source_train,8376,ncm::CY25-05_1-#1 ncm::CY25-05_1-#10 ncm::CY25-05_1-#11 ncm::CY25-05_1-#12 ncm::CY25-05_1-#13 ncm::CY25-05_1-#14 ncm::CY25-05_1-#15 ncm::CY25-05_1-#2 ncm::CY25-05_1-#3 ncm::CY25-05_1-#4 ncm::CY25-05_1-#5 ncm::CY25-05_1-#6 ncm::CY25-05_1-#7 ncm::CY25-05_1-#8 ncm::CY25-05_1-#9 ncm::CY35-05_1-#1 ncm::CY35-05_1-#2 ncm::CY35-05_1-#3 ncm::CY35-05_1-#4,1.0,1277.0,2,0.0,0.0
+tju-ncm_temperature,62,source_selection,768,ncm::CY25-05_1-#20 ncm::CY25-05_1-#21 ncm::CY25-05_1-#22 ncm::CY25-05_1-#23,1.0,193.0,2,0.0,0.0
+tju-ncm_temperature,62,old_test,1059,ncm::CY25-05_1-#16 ncm::CY25-05_1-#17 ncm::CY25-05_1-#18 ncm::CY25-05_1-#19,1.0,343.0,2,0.0,0.0
+tju-ncm_temperature,62,update,5297,ncm::CY45-05_1-#1 ncm::CY45-05_1-#10 ncm::CY45-05_1-#11 ncm::CY45-05_1-#12 ncm::CY45-05_1-#13 ncm::CY45-05_1-#14 ncm::CY45-05_1-#15 ncm::CY45-05_1-#16 ncm::CY45-05_1-#17 ncm::CY45-05_1-#18 ncm::CY45-05_1-#2 ncm::CY45-05_1-#3 ncm::CY45-05_1-#4 ncm::CY45-05_1-#5 ncm::CY45-05_1-#6 ncm::CY45-05_1-#7 ncm::CY45-05_1-#8 ncm::CY45-05_1-#9,1.0,520.0,2,0.0,0.0
+tju-ncm_temperature,62,selection,1764,ncm::CY45-05_1-#1 ncm::CY45-05_1-#10 ncm::CY45-05_1-#11 ncm::CY45-05_1-#12 ncm::CY45-05_1-#13 ncm::CY45-05_1-#14 ncm::CY45-05_1-#15 ncm::CY45-05_1-#16 ncm::CY45-05_1-#17 ncm::CY45-05_1-#18 ncm::CY45-05_1-#2 ncm::CY45-05_1-#3 ncm::CY45-05_1-#4 ncm::CY45-05_1-#5 ncm::CY45-05_1-#6 ncm::CY45-05_1-#7 ncm::CY45-05_1-#8 ncm::CY45-05_1-#9,123.0,693.0,2,0.0,0.0
+tju-ncm_temperature,62,qualification_holdout,1774,ncm::CY45-05_1-#1 ncm::CY45-05_1-#10 ncm::CY45-05_1-#11 ncm::CY45-05_1-#12 ncm::CY45-05_1-#13 ncm::CY45-05_1-#14 ncm::CY45-05_1-#15 ncm::CY45-05_1-#16 ncm::CY45-05_1-#17 ncm::CY45-05_1-#18 ncm::CY45-05_1-#2 ncm::CY45-05_1-#3 ncm::CY45-05_1-#4 ncm::CY45-05_1-#5 ncm::CY45-05_1-#6 ncm::CY45-05_1-#7 ncm::CY45-05_1-#8 ncm::CY45-05_1-#9,164.0,868.0,2,0.0,0.0
+tju-ncm_temperature,62,test,8761,ncm::CY45-05_1-#19 ncm::CY45-05_1-#20 ncm::CY45-05_1-#21 ncm::CY45-05_1-#22 ncm::CY45-05_1-#23 ncm::CY45-05_1-#24 ncm::CY45-05_1-#25 ncm::CY45-05_1-#26 ncm::CY45-05_1-#27 ncm::CY45-05_1-#28,1.0,933.0,2,0.0,0.0
+tju-ncm_temperature,72,source_train,8376,ncm::CY25-05_1-#1 ncm::CY25-05_1-#10 ncm::CY25-05_1-#11 ncm::CY25-05_1-#12 ncm::CY25-05_1-#13 ncm::CY25-05_1-#14 ncm::CY25-05_1-#15 ncm::CY25-05_1-#2 ncm::CY25-05_1-#3 ncm::CY25-05_1-#4 ncm::CY25-05_1-#5 ncm::CY25-05_1-#6 ncm::CY25-05_1-#7 ncm::CY25-05_1-#8 ncm::CY25-05_1-#9 ncm::CY35-05_1-#1 ncm::CY35-05_1-#2 ncm::CY35-05_1-#3 ncm::CY35-05_1-#4,1.0,1277.0,2,0.0,0.0
+tju-ncm_temperature,72,source_selection,768,ncm::CY25-05_1-#20 ncm::CY25-05_1-#21 ncm::CY25-05_1-#22 ncm::CY25-05_1-#23,1.0,193.0,2,0.0,0.0
+tju-ncm_temperature,72,old_test,1059,ncm::CY25-05_1-#16 ncm::CY25-05_1-#17 ncm::CY25-05_1-#18 ncm::CY25-05_1-#19,1.0,343.0,2,0.0,0.0
+tju-ncm_temperature,72,update,5297,ncm::CY45-05_1-#1 ncm::CY45-05_1-#10 ncm::CY45-05_1-#11 ncm::CY45-05_1-#12 ncm::CY45-05_1-#13 ncm::CY45-05_1-#14 ncm::CY45-05_1-#15 ncm::CY45-05_1-#16 ncm::CY45-05_1-#17 ncm::CY45-05_1-#18 ncm::CY45-05_1-#2 ncm::CY45-05_1-#3 ncm::CY45-05_1-#4 ncm::CY45-05_1-#5 ncm::CY45-05_1-#6 ncm::CY45-05_1-#7 ncm::CY45-05_1-#8 ncm::CY45-05_1-#9,1.0,520.0,2,0.0,0.0
+tju-ncm_temperature,72,selection,1764,ncm::CY45-05_1-#1 ncm::CY45-05_1-#10 ncm::CY45-05_1-#11 ncm::CY45-05_1-#12 ncm::CY45-05_1-#13 ncm::CY45-05_1-#14 ncm::CY45-05_1-#15 ncm::CY45-05_1-#16 ncm::CY45-05_1-#17 ncm::CY45-05_1-#18 ncm::CY45-05_1-#2 ncm::CY45-05_1-#3 ncm::CY45-05_1-#4 ncm::CY45-05_1-#5 ncm::CY45-05_1-#6 ncm::CY45-05_1-#7 ncm::CY45-05_1-#8 ncm::CY45-05_1-#9,123.0,693.0,2,0.0,0.0
+tju-ncm_temperature,72,qualification_holdout,1774,ncm::CY45-05_1-#1 ncm::CY45-05_1-#10 ncm::CY45-05_1-#11 ncm::CY45-05_1-#12 ncm::CY45-05_1-#13 ncm::CY45-05_1-#14 ncm::CY45-05_1-#15 ncm::CY45-05_1-#16 ncm::CY45-05_1-#17 ncm::CY45-05_1-#18 ncm::CY45-05_1-#2 ncm::CY45-05_1-#3 ncm::CY45-05_1-#4 ncm::CY45-05_1-#5 ncm::CY45-05_1-#6 ncm::CY45-05_1-#7 ncm::CY45-05_1-#8 ncm::CY45-05_1-#9,164.0,868.0,2,0.0,0.0
+tju-ncm_temperature,72,test,8761,ncm::CY45-05_1-#19 ncm::CY45-05_1-#20 ncm::CY45-05_1-#21 ncm::CY45-05_1-#22 ncm::CY45-05_1-#23 ncm::CY45-05_1-#24 ncm::CY45-05_1-#25 ncm::CY45-05_1-#26 ncm::CY45-05_1-#27 ncm::CY45-05_1-#28,1.0,933.0,2,0.0,0.0
+tju-ncm_temperature,82,source_train,8376,ncm::CY25-05_1-#1 ncm::CY25-05_1-#10 ncm::CY25-05_1-#11 ncm::CY25-05_1-#12 ncm::CY25-05_1-#13 ncm::CY25-05_1-#14 ncm::CY25-05_1-#15 ncm::CY25-05_1-#2 ncm::CY25-05_1-#3 ncm::CY25-05_1-#4 ncm::CY25-05_1-#5 ncm::CY25-05_1-#6 ncm::CY25-05_1-#7 ncm::CY25-05_1-#8 ncm::CY25-05_1-#9 ncm::CY35-05_1-#1 ncm::CY35-05_1-#2 ncm::CY35-05_1-#3 ncm::CY35-05_1-#4,1.0,1277.0,2,0.0,0.0
+tju-ncm_temperature,82,source_selection,768,ncm::CY25-05_1-#20 ncm::CY25-05_1-#21 ncm::CY25-05_1-#22 ncm::CY25-05_1-#23,1.0,193.0,2,0.0,0.0
+tju-ncm_temperature,82,old_test,1059,ncm::CY25-05_1-#16 ncm::CY25-05_1-#17 ncm::CY25-05_1-#18 ncm::CY25-05_1-#19,1.0,343.0,2,0.0,0.0
+tju-ncm_temperature,82,update,5297,ncm::CY45-05_1-#1 ncm::CY45-05_1-#10 ncm::CY45-05_1-#11 ncm::CY45-05_1-#12 ncm::CY45-05_1-#13 ncm::CY45-05_1-#14 ncm::CY45-05_1-#15 ncm::CY45-05_1-#16 ncm::CY45-05_1-#17 ncm::CY45-05_1-#18 ncm::CY45-05_1-#2 ncm::CY45-05_1-#3 ncm::CY45-05_1-#4 ncm::CY45-05_1-#5 ncm::CY45-05_1-#6 ncm::CY45-05_1-#7 ncm::CY45-05_1-#8 ncm::CY45-05_1-#9,1.0,520.0,2,0.0,0.0
+tju-ncm_temperature,82,selection,1764,ncm::CY45-05_1-#1 ncm::CY45-05_1-#10 ncm::CY45-05_1-#11 ncm::CY45-05_1-#12 ncm::CY45-05_1-#13 ncm::CY45-05_1-#14 ncm::CY45-05_1-#15 ncm::CY45-05_1-#16 ncm::CY45-05_1-#17 ncm::CY45-05_1-#18 ncm::CY45-05_1-#2 ncm::CY45-05_1-#3 ncm::CY45-05_1-#4 ncm::CY45-05_1-#5 ncm::CY45-05_1-#6 ncm::CY45-05_1-#7 ncm::CY45-05_1-#8 ncm::CY45-05_1-#9,123.0,693.0,2,0.0,0.0
+tju-ncm_temperature,82,qualification_holdout,1774,ncm::CY45-05_1-#1 ncm::CY45-05_1-#10 ncm::CY45-05_1-#11 ncm::CY45-05_1-#12 ncm::CY45-05_1-#13 ncm::CY45-05_1-#14 ncm::CY45-05_1-#15 ncm::CY45-05_1-#16 ncm::CY45-05_1-#17 ncm::CY45-05_1-#18 ncm::CY45-05_1-#2 ncm::CY45-05_1-#3 ncm::CY45-05_1-#4 ncm::CY45-05_1-#5 ncm::CY45-05_1-#6 ncm::CY45-05_1-#7 ncm::CY45-05_1-#8 ncm::CY45-05_1-#9,164.0,868.0,2,0.0,0.0
+tju-ncm_temperature,82,test,8761,ncm::CY45-05_1-#19 ncm::CY45-05_1-#20 ncm::CY45-05_1-#21 ncm::CY45-05_1-#22 ncm::CY45-05_1-#23 ncm::CY45-05_1-#24 ncm::CY45-05_1-#25 ncm::CY45-05_1-#26 ncm::CY45-05_1-#27 ncm::CY45-05_1-#28,1.0,933.0,2,0.0,0.0
+tju_nca_temp,42,source_train,3081,nca::CY25-05_1-#1 nca::CY25-05_1-#10 nca::CY25-05_1-#11 nca::CY25-05_1-#12 nca::CY25-05_1-#2 nca::CY25-05_1-#3 nca::CY25-05_1-#4 nca::CY25-05_1-#5 nca::CY25-05_1-#6 nca::CY25-05_1-#7 nca::CY25-05_1-#8 nca::CY25-05_1-#9 nca::CY35-05_1-#1 nca::CY35-05_1-#2,1.0,570.0,2,0.0,0.0
+tju_nca_temp,42,source_selection,567,nca::CY25-05_1-#17 nca::CY25-05_1-#18 nca::CY25-05_1-#19 nca::CY35-05_1-#3,1.0,193.0,2,0.0,0.0
+tju_nca_temp,42,old_test,741,nca::CY25-05_1-#13 nca::CY25-05_1-#14 nca::CY25-05_1-#15 nca::CY25-05_1-#16,1.0,194.0,2,0.0,0.0
+tju_nca_temp,42,update,5347,nca::CY45-05_1-#1 nca::CY45-05_1-#10 nca::CY45-05_1-#11 nca::CY45-05_1-#12 nca::CY45-05_1-#13 nca::CY45-05_1-#14 nca::CY45-05_1-#15 nca::CY45-05_1-#16 nca::CY45-05_1-#17 nca::CY45-05_1-#18 nca::CY45-05_1-#2 nca::CY45-05_1-#3 nca::CY45-05_1-#4 nca::CY45-05_1-#5 nca::CY45-05_1-#6 nca::CY45-05_1-#7 nca::CY45-05_1-#8 nca::CY45-05_1-#9,1.0,480.0,2,0.0,0.0
+tju_nca_temp,42,selection,1780,nca::CY45-05_1-#1 nca::CY45-05_1-#10 nca::CY45-05_1-#11 nca::CY45-05_1-#12 nca::CY45-05_1-#13 nca::CY45-05_1-#14 nca::CY45-05_1-#15 nca::CY45-05_1-#16 nca::CY45-05_1-#17 nca::CY45-05_1-#18 nca::CY45-05_1-#2 nca::CY45-05_1-#3 nca::CY45-05_1-#4 nca::CY45-05_1-#5 nca::CY45-05_1-#6 nca::CY45-05_1-#7 nca::CY45-05_1-#8 nca::CY45-05_1-#9,125.0,640.0,2,0.0,0.0
+tju_nca_temp,42,qualification_holdout,1789,nca::CY45-05_1-#1 nca::CY45-05_1-#10 nca::CY45-05_1-#11 nca::CY45-05_1-#12 nca::CY45-05_1-#13 nca::CY45-05_1-#14 nca::CY45-05_1-#15 nca::CY45-05_1-#16 nca::CY45-05_1-#17 nca::CY45-05_1-#18 nca::CY45-05_1-#2 nca::CY45-05_1-#3 nca::CY45-05_1-#4 nca::CY45-05_1-#5 nca::CY45-05_1-#6 nca::CY45-05_1-#7 nca::CY45-05_1-#8 nca::CY45-05_1-#9,167.0,800.0,2,0.0,0.0
+tju_nca_temp,42,test,6856,nca::CY45-05_1-#19 nca::CY45-05_1-#20 nca::CY45-05_1-#21 nca::CY45-05_1-#22 nca::CY45-05_1-#23 nca::CY45-05_1-#24 nca::CY45-05_1-#25 nca::CY45-05_1-#26 nca::CY45-05_1-#27 nca::CY45-05_1-#28,1.0,739.0,2,0.0,0.0
+tju_nca_temp,52,source_train,3081,nca::CY25-05_1-#1 nca::CY25-05_1-#10 nca::CY25-05_1-#11 nca::CY25-05_1-#12 nca::CY25-05_1-#2 nca::CY25-05_1-#3 nca::CY25-05_1-#4 nca::CY25-05_1-#5 nca::CY25-05_1-#6 nca::CY25-05_1-#7 nca::CY25-05_1-#8 nca::CY25-05_1-#9 nca::CY35-05_1-#1 nca::CY35-05_1-#2,1.0,570.0,2,0.0,0.0
+tju_nca_temp,52,source_selection,567,nca::CY25-05_1-#17 nca::CY25-05_1-#18 nca::CY25-05_1-#19 nca::CY35-05_1-#3,1.0,193.0,2,0.0,0.0
+tju_nca_temp,52,old_test,741,nca::CY25-05_1-#13 nca::CY25-05_1-#14 nca::CY25-05_1-#15 nca::CY25-05_1-#16,1.0,194.0,2,0.0,0.0
+tju_nca_temp,52,update,5347,nca::CY45-05_1-#1 nca::CY45-05_1-#10 nca::CY45-05_1-#11 nca::CY45-05_1-#12 nca::CY45-05_1-#13 nca::CY45-05_1-#14 nca::CY45-05_1-#15 nca::CY45-05_1-#16 nca::CY45-05_1-#17 nca::CY45-05_1-#18 nca::CY45-05_1-#2 nca::CY45-05_1-#3 nca::CY45-05_1-#4 nca::CY45-05_1-#5 nca::CY45-05_1-#6 nca::CY45-05_1-#7 nca::CY45-05_1-#8 nca::CY45-05_1-#9,1.0,480.0,2,0.0,0.0
+tju_nca_temp,52,selection,1780,nca::CY45-05_1-#1 nca::CY45-05_1-#10 nca::CY45-05_1-#11 nca::CY45-05_1-#12 nca::CY45-05_1-#13 nca::CY45-05_1-#14 nca::CY45-05_1-#15 nca::CY45-05_1-#16 nca::CY45-05_1-#17 nca::CY45-05_1-#18 nca::CY45-05_1-#2 nca::CY45-05_1-#3 nca::CY45-05_1-#4 nca::CY45-05_1-#5 nca::CY45-05_1-#6 nca::CY45-05_1-#7 nca::CY45-05_1-#8 nca::CY45-05_1-#9,125.0,640.0,2,0.0,0.0
+tju_nca_temp,52,qualification_holdout,1789,nca::CY45-05_1-#1 nca::CY45-05_1-#10 nca::CY45-05_1-#11 nca::CY45-05_1-#12 nca::CY45-05_1-#13 nca::CY45-05_1-#14 nca::CY45-05_1-#15 nca::CY45-05_1-#16 nca::CY45-05_1-#17 nca::CY45-05_1-#18 nca::CY45-05_1-#2 nca::CY45-05_1-#3 nca::CY45-05_1-#4 nca::CY45-05_1-#5 nca::CY45-05_1-#6 nca::CY45-05_1-#7 nca::CY45-05_1-#8 nca::CY45-05_1-#9,167.0,800.0,2,0.0,0.0
+tju_nca_temp,52,test,6856,nca::CY45-05_1-#19 nca::CY45-05_1-#20 nca::CY45-05_1-#21 nca::CY45-05_1-#22 nca::CY45-05_1-#23 nca::CY45-05_1-#24 nca::CY45-05_1-#25 nca::CY45-05_1-#26 nca::CY45-05_1-#27 nca::CY45-05_1-#28,1.0,739.0,2,0.0,0.0
+tju_nca_temp,62,source_train,3081,nca::CY25-05_1-#1 nca::CY25-05_1-#10 nca::CY25-05_1-#11 nca::CY25-05_1-#12 nca::CY25-05_1-#2 nca::CY25-05_1-#3 nca::CY25-05_1-#4 nca::CY25-05_1-#5 nca::CY25-05_1-#6 nca::CY25-05_1-#7 nca::CY25-05_1-#8 nca::CY25-05_1-#9 nca::CY35-05_1-#1 nca::CY35-05_1-#2,1.0,570.0,2,0.0,0.0
+tju_nca_temp,62,source_selection,567,nca::CY25-05_1-#17 nca::CY25-05_1-#18 nca::CY25-05_1-#19 nca::CY35-05_1-#3,1.0,193.0,2,0.0,0.0
+tju_nca_temp,62,old_test,741,nca::CY25-05_1-#13 nca::CY25-05_1-#14 nca::CY25-05_1-#15 nca::CY25-05_1-#16,1.0,194.0,2,0.0,0.0
+tju_nca_temp,62,update,5347,nca::CY45-05_1-#1 nca::CY45-05_1-#10 nca::CY45-05_1-#11 nca::CY45-05_1-#12 nca::CY45-05_1-#13 nca::CY45-05_1-#14 nca::CY45-05_1-#15 nca::CY45-05_1-#16 nca::CY45-05_1-#17 nca::CY45-05_1-#18 nca::CY45-05_1-#2 nca::CY45-05_1-#3 nca::CY45-05_1-#4 nca::CY45-05_1-#5 nca::CY45-05_1-#6 nca::CY45-05_1-#7 nca::CY45-05_1-#8 nca::CY45-05_1-#9,1.0,480.0,2,0.0,0.0
+tju_nca_temp,62,selection,1780,nca::CY45-05_1-#1 nca::CY45-05_1-#10 nca::CY45-05_1-#11 nca::CY45-05_1-#12 nca::CY45-05_1-#13 nca::CY45-05_1-#14 nca::CY45-05_1-#15 nca::CY45-05_1-#16 nca::CY45-05_1-#17 nca::CY45-05_1-#18 nca::CY45-05_1-#2 nca::CY45-05_1-#3 nca::CY45-05_1-#4 nca::CY45-05_1-#5 nca::CY45-05_1-#6 nca::CY45-05_1-#7 nca::CY45-05_1-#8 nca::CY45-05_1-#9,125.0,640.0,2,0.0,0.0
+tju_nca_temp,62,qualification_holdout,1789,nca::CY45-05_1-#1 nca::CY45-05_1-#10 nca::CY45-05_1-#11 nca::CY45-05_1-#12 nca::CY45-05_1-#13 nca::CY45-05_1-#14 nca::CY45-05_1-#15 nca::CY45-05_1-#16 nca::CY45-05_1-#17 nca::CY45-05_1-#18 nca::CY45-05_1-#2 nca::CY45-05_1-#3 nca::CY45-05_1-#4 nca::CY45-05_1-#5 nca::CY45-05_1-#6 nca::CY45-05_1-#7 nca::CY45-05_1-#8 nca::CY45-05_1-#9,167.0,800.0,2,0.0,0.0
+tju_nca_temp,62,test,6856,nca::CY45-05_1-#19 nca::CY45-05_1-#20 nca::CY45-05_1-#21 nca::CY45-05_1-#22 nca::CY45-05_1-#23 nca::CY45-05_1-#24 nca::CY45-05_1-#25 nca::CY45-05_1-#26 nca::CY45-05_1-#27 nca::CY45-05_1-#28,1.0,739.0,2,0.0,0.0
+tju_nca_temp,72,source_train,3081,nca::CY25-05_1-#1 nca::CY25-05_1-#10 nca::CY25-05_1-#11 nca::CY25-05_1-#12 nca::CY25-05_1-#2 nca::CY25-05_1-#3 nca::CY25-05_1-#4 nca::CY25-05_1-#5 nca::CY25-05_1-#6 nca::CY25-05_1-#7 nca::CY25-05_1-#8 nca::CY25-05_1-#9 nca::CY35-05_1-#1 nca::CY35-05_1-#2,1.0,570.0,2,0.0,0.0
+tju_nca_temp,72,source_selection,567,nca::CY25-05_1-#17 nca::CY25-05_1-#18 nca::CY25-05_1-#19 nca::CY35-05_1-#3,1.0,193.0,2,0.0,0.0
+tju_nca_temp,72,old_test,741,nca::CY25-05_1-#13 nca::CY25-05_1-#14 nca::CY25-05_1-#15 nca::CY25-05_1-#16,1.0,194.0,2,0.0,0.0
+tju_nca_temp,72,update,5347,nca::CY45-05_1-#1 nca::CY45-05_1-#10 nca::CY45-05_1-#11 nca::CY45-05_1-#12 nca::CY45-05_1-#13 nca::CY45-05_1-#14 nca::CY45-05_1-#15 nca::CY45-05_1-#16 nca::CY45-05_1-#17 nca::CY45-05_1-#18 nca::CY45-05_1-#2 nca::CY45-05_1-#3 nca::CY45-05_1-#4 nca::CY45-05_1-#5 nca::CY45-05_1-#6 nca::CY45-05_1-#7 nca::CY45-05_1-#8 nca::CY45-05_1-#9,1.0,480.0,2,0.0,0.0
+tju_nca_temp,72,selection,1780,nca::CY45-05_1-#1 nca::CY45-05_1-#10 nca::CY45-05_1-#11 nca::CY45-05_1-#12 nca::CY45-05_1-#13 nca::CY45-05_1-#14 nca::CY45-05_1-#15 nca::CY45-05_1-#16 nca::CY45-05_1-#17 nca::CY45-05_1-#18 nca::CY45-05_1-#2 nca::CY45-05_1-#3 nca::CY45-05_1-#4 nca::CY45-05_1-#5 nca::CY45-05_1-#6 nca::CY45-05_1-#7 nca::CY45-05_1-#8 nca::CY45-05_1-#9,125.0,640.0,2,0.0,0.0
+tju_nca_temp,72,qualification_holdout,1789,nca::CY45-05_1-#1 nca::CY45-05_1-#10 nca::CY45-05_1-#11 nca::CY45-05_1-#12 nca::CY45-05_1-#13 nca::CY45-05_1-#14 nca::CY45-05_1-#15 nca::CY45-05_1-#16 nca::CY45-05_1-#17 nca::CY45-05_1-#18 nca::CY45-05_1-#2 nca::CY45-05_1-#3 nca::CY45-05_1-#4 nca::CY45-05_1-#5 nca::CY45-05_1-#6 nca::CY45-05_1-#7 nca::CY45-05_1-#8 nca::CY45-05_1-#9,167.0,800.0,2,0.0,0.0
+tju_nca_temp,72,test,6856,nca::CY45-05_1-#19 nca::CY45-05_1-#20 nca::CY45-05_1-#21 nca::CY45-05_1-#22 nca::CY45-05_1-#23 nca::CY45-05_1-#24 nca::CY45-05_1-#25 nca::CY45-05_1-#26 nca::CY45-05_1-#27 nca::CY45-05_1-#28,1.0,739.0,2,0.0,0.0
+tju_nca_temp,82,source_train,3081,nca::CY25-05_1-#1 nca::CY25-05_1-#10 nca::CY25-05_1-#11 nca::CY25-05_1-#12 nca::CY25-05_1-#2 nca::CY25-05_1-#3 nca::CY25-05_1-#4 nca::CY25-05_1-#5 nca::CY25-05_1-#6 nca::CY25-05_1-#7 nca::CY25-05_1-#8 nca::CY25-05_1-#9 nca::CY35-05_1-#1 nca::CY35-05_1-#2,1.0,570.0,2,0.0,0.0
+tju_nca_temp,82,source_selection,567,nca::CY25-05_1-#17 nca::CY25-05_1-#18 nca::CY25-05_1-#19 nca::CY35-05_1-#3,1.0,193.0,2,0.0,0.0
+tju_nca_temp,82,old_test,741,nca::CY25-05_1-#13 nca::CY25-05_1-#14 nca::CY25-05_1-#15 nca::CY25-05_1-#16,1.0,194.0,2,0.0,0.0
+tju_nca_temp,82,update,5347,nca::CY45-05_1-#1 nca::CY45-05_1-#10 nca::CY45-05_1-#11 nca::CY45-05_1-#12 nca::CY45-05_1-#13 nca::CY45-05_1-#14 nca::CY45-05_1-#15 nca::CY45-05_1-#16 nca::CY45-05_1-#17 nca::CY45-05_1-#18 nca::CY45-05_1-#2 nca::CY45-05_1-#3 nca::CY45-05_1-#4 nca::CY45-05_1-#5 nca::CY45-05_1-#6 nca::CY45-05_1-#7 nca::CY45-05_1-#8 nca::CY45-05_1-#9,1.0,480.0,2,0.0,0.0
+tju_nca_temp,82,selection,1780,nca::CY45-05_1-#1 nca::CY45-05_1-#10 nca::CY45-05_1-#11 nca::CY45-05_1-#12 nca::CY45-05_1-#13 nca::CY45-05_1-#14 nca::CY45-05_1-#15 nca::CY45-05_1-#16 nca::CY45-05_1-#17 nca::CY45-05_1-#18 nca::CY45-05_1-#2 nca::CY45-05_1-#3 nca::CY45-05_1-#4 nca::CY45-05_1-#5 nca::CY45-05_1-#6 nca::CY45-05_1-#7 nca::CY45-05_1-#8 nca::CY45-05_1-#9,125.0,640.0,2,0.0,0.0
+tju_nca_temp,82,qualification_holdout,1789,nca::CY45-05_1-#1 nca::CY45-05_1-#10 nca::CY45-05_1-#11 nca::CY45-05_1-#12 nca::CY45-05_1-#13 nca::CY45-05_1-#14 nca::CY45-05_1-#15 nca::CY45-05_1-#16 nca::CY45-05_1-#17 nca::CY45-05_1-#18 nca::CY45-05_1-#2 nca::CY45-05_1-#3 nca::CY45-05_1-#4 nca::CY45-05_1-#5 nca::CY45-05_1-#6 nca::CY45-05_1-#7 nca::CY45-05_1-#8 nca::CY45-05_1-#9,167.0,800.0,2,0.0,0.0
+tju_nca_temp,82,test,6856,nca::CY45-05_1-#19 nca::CY45-05_1-#20 nca::CY45-05_1-#21 nca::CY45-05_1-#22 nca::CY45-05_1-#23 nca::CY45-05_1-#24 nca::CY45-05_1-#25 nca::CY45-05_1-#26 nca::CY45-05_1-#27 nca::CY45-05_1-#28,1.0,739.0,2,0.0,0.0
+calce_vi,42,source_train,45,CS2_35 CS2_36,1.0,473.0,2,0.0,0.0
+calce_vi,42,source_selection,16,CS2_33 CS2_34,1.0,215.0,2,0.0,0.0
+calce_vi,42,old_test,24,CS2_37 CS2_38,1.0,282.0,2,0.0,0.0
+calce_vi,42,update,40,CX2_33 CX2_34 CX2_35,1.0,1375.0,2,0.0,0.0
+calce_vi,42,selection,12,CX2_33 CX2_34 CX2_35,1219.0,1542.0,2,0.0,0.0
+calce_vi,42,qualification_holdout,17,CX2_33 CX2_34 CX2_35,1223.0,1550.0,2,0.0,0.0
+calce_vi,42,test,55,CX2_16 CX2_36 CX2_37,1.0,1665.0,2,0.0,0.0
+calce_vi,52,source_train,45,CS2_35 CS2_36,1.0,473.0,2,0.0,0.0
+calce_vi,52,source_selection,16,CS2_33 CS2_34,1.0,215.0,2,0.0,0.0
+calce_vi,52,old_test,24,CS2_37 CS2_38,1.0,282.0,2,0.0,0.0
+calce_vi,52,update,40,CX2_33 CX2_34 CX2_35,1.0,1375.0,2,0.0,0.0
+calce_vi,52,selection,12,CX2_33 CX2_34 CX2_35,1219.0,1542.0,2,0.0,0.0
+calce_vi,52,qualification_holdout,17,CX2_33 CX2_34 CX2_35,1223.0,1550.0,2,0.0,0.0
+calce_vi,52,test,55,CX2_16 CX2_36 CX2_37,1.0,1665.0,2,0.0,0.0
+calce_vi,62,source_train,45,CS2_35 CS2_36,1.0,473.0,2,0.0,0.0
+calce_vi,62,source_selection,16,CS2_33 CS2_34,1.0,215.0,2,0.0,0.0
+calce_vi,62,old_test,24,CS2_37 CS2_38,1.0,282.0,2,0.0,0.0
+calce_vi,62,update,40,CX2_33 CX2_34 CX2_35,1.0,1375.0,2,0.0,0.0
+calce_vi,62,selection,12,CX2_33 CX2_34 CX2_35,1219.0,1542.0,2,0.0,0.0
+calce_vi,62,qualification_holdout,17,CX2_33 CX2_34 CX2_35,1223.0,1550.0,2,0.0,0.0
+calce_vi,62,test,55,CX2_16 CX2_36 CX2_37,1.0,1665.0,2,0.0,0.0
+calce_vi,72,source_train,45,CS2_35 CS2_36,1.0,473.0,2,0.0,0.0
+calce_vi,72,source_selection,16,CS2_33 CS2_34,1.0,215.0,2,0.0,0.0
+calce_vi,72,old_test,24,CS2_37 CS2_38,1.0,282.0,2,0.0,0.0
+calce_vi,72,update,40,CX2_33 CX2_34 CX2_35,1.0,1375.0,2,0.0,0.0
+calce_vi,72,selection,12,CX2_33 CX2_34 CX2_35,1219.0,1542.0,2,0.0,0.0
+calce_vi,72,qualification_holdout,17,CX2_33 CX2_34 CX2_35,1223.0,1550.0,2,0.0,0.0
+calce_vi,72,test,55,CX2_16 CX2_36 CX2_37,1.0,1665.0,2,0.0,0.0
+calce_vi,82,source_train,45,CS2_35 CS2_36,1.0,473.0,2,0.0,0.0
+calce_vi,82,source_selection,16,CS2_33 CS2_34,1.0,215.0,2,0.0,0.0
+calce_vi,82,old_test,24,CS2_37 CS2_38,1.0,282.0,2,0.0,0.0
+calce_vi,82,update,40,CX2_33 CX2_34 CX2_35,1.0,1375.0,2,0.0,0.0
+calce_vi,82,selection,12,CX2_33 CX2_34 CX2_35,1219.0,1542.0,2,0.0,0.0
+calce_vi,82,qualification_holdout,17,CX2_33 CX2_34 CX2_35,1223.0,1550.0,2,0.0,0.0
+calce_vi,82,test,55,CX2_16 CX2_36 CX2_37,1.0,1665.0,2,0.0,0.0
+tju_ncm_to_nca,42,source_train,3664,ncm::CY25-05_1-#1 ncm::CY25-05_1-#10 ncm::CY25-05_1-#11 ncm::CY25-05_1-#12 ncm::CY25-05_1-#13 ncm::CY25-05_1-#14 ncm::CY25-05_1-#15 ncm::CY25-05_1-#2 ncm::CY25-05_1-#3 ncm::CY25-05_1-#4 ncm::CY25-05_1-#5 ncm::CY25-05_1-#6 ncm::CY25-05_1-#7 ncm::CY25-05_1-#8 ncm::CY25-05_1-#9,1.0,480.0,2,0.0,0.0
+tju_ncm_to_nca,42,source_selection,768,ncm::CY25-05_1-#20 ncm::CY25-05_1-#21 ncm::CY25-05_1-#22 ncm::CY25-05_1-#23,1.0,193.0,2,0.0,0.0
+tju_ncm_to_nca,42,old_test,1059,ncm::CY25-05_1-#16 ncm::CY25-05_1-#17 ncm::CY25-05_1-#18 ncm::CY25-05_1-#19,1.0,343.0,2,0.0,0.0
+tju_ncm_to_nca,42,update,1193,nca::CY25-05_1-#1 nca::CY25-05_1-#10 nca::CY25-05_1-#11 nca::CY25-05_1-#12 nca::CY25-05_1-#2 nca::CY25-05_1-#3 nca::CY25-05_1-#4 nca::CY25-05_1-#5 nca::CY25-05_1-#6 nca::CY25-05_1-#7 nca::CY25-05_1-#8 nca::CY25-05_1-#9,1.0,124.0,2,0.0,0.0
+tju_ncm_to_nca,42,selection,393,nca::CY25-05_1-#1 nca::CY25-05_1-#10 nca::CY25-05_1-#11 nca::CY25-05_1-#12 nca::CY25-05_1-#2 nca::CY25-05_1-#3 nca::CY25-05_1-#4 nca::CY25-05_1-#5 nca::CY25-05_1-#6 nca::CY25-05_1-#7 nca::CY25-05_1-#8 nca::CY25-05_1-#9,65.0,165.0,2,0.0,0.0
+tju_ncm_to_nca,42,qualification_holdout,415,nca::CY25-05_1-#1 nca::CY25-05_1-#10 nca::CY25-05_1-#11 nca::CY25-05_1-#12 nca::CY25-05_1-#2 nca::CY25-05_1-#3 nca::CY25-05_1-#4 nca::CY25-05_1-#5 nca::CY25-05_1-#6 nca::CY25-05_1-#7 nca::CY25-05_1-#8 nca::CY25-05_1-#9,86.0,208.0,2,0.0,0.0
+tju_ncm_to_nca,42,test,1277,nca::CY25-05_1-#13 nca::CY25-05_1-#14 nca::CY25-05_1-#15 nca::CY25-05_1-#16 nca::CY25-05_1-#17 nca::CY25-05_1-#18 nca::CY25-05_1-#19,1.0,194.0,2,0.0,0.0
+tju_ncm_to_nca,52,source_train,3664,ncm::CY25-05_1-#1 ncm::CY25-05_1-#10 ncm::CY25-05_1-#11 ncm::CY25-05_1-#12 ncm::CY25-05_1-#13 ncm::CY25-05_1-#14 ncm::CY25-05_1-#15 ncm::CY25-05_1-#2 ncm::CY25-05_1-#3 ncm::CY25-05_1-#4 ncm::CY25-05_1-#5 ncm::CY25-05_1-#6 ncm::CY25-05_1-#7 ncm::CY25-05_1-#8 ncm::CY25-05_1-#9,1.0,480.0,2,0.0,0.0
+tju_ncm_to_nca,52,source_selection,768,ncm::CY25-05_1-#20 ncm::CY25-05_1-#21 ncm::CY25-05_1-#22 ncm::CY25-05_1-#23,1.0,193.0,2,0.0,0.0
+tju_ncm_to_nca,52,old_test,1059,ncm::CY25-05_1-#16 ncm::CY25-05_1-#17 ncm::CY25-05_1-#18 ncm::CY25-05_1-#19,1.0,343.0,2,0.0,0.0
+tju_ncm_to_nca,52,update,1193,nca::CY25-05_1-#1 nca::CY25-05_1-#10 nca::CY25-05_1-#11 nca::CY25-05_1-#12 nca::CY25-05_1-#2 nca::CY25-05_1-#3 nca::CY25-05_1-#4 nca::CY25-05_1-#5 nca::CY25-05_1-#6 nca::CY25-05_1-#7 nca::CY25-05_1-#8 nca::CY25-05_1-#9,1.0,124.0,2,0.0,0.0
+tju_ncm_to_nca,52,selection,393,nca::CY25-05_1-#1 nca::CY25-05_1-#10 nca::CY25-05_1-#11 nca::CY25-05_1-#12 nca::CY25-05_1-#2 nca::CY25-05_1-#3 nca::CY25-05_1-#4 nca::CY25-05_1-#5 nca::CY25-05_1-#6 nca::CY25-05_1-#7 nca::CY25-05_1-#8 nca::CY25-05_1-#9,65.0,165.0,2,0.0,0.0
+tju_ncm_to_nca,52,qualification_holdout,415,nca::CY25-05_1-#1 nca::CY25-05_1-#10 nca::CY25-05_1-#11 nca::CY25-05_1-#12 nca::CY25-05_1-#2 nca::CY25-05_1-#3 nca::CY25-05_1-#4 nca::CY25-05_1-#5 nca::CY25-05_1-#6 nca::CY25-05_1-#7 nca::CY25-05_1-#8 nca::CY25-05_1-#9,86.0,208.0,2,0.0,0.0
+tju_ncm_to_nca,52,test,1277,nca::CY25-05_1-#13 nca::CY25-05_1-#14 nca::CY25-05_1-#15 nca::CY25-05_1-#16 nca::CY25-05_1-#17 nca::CY25-05_1-#18 nca::CY25-05_1-#19,1.0,194.0,2,0.0,0.0
+tju_ncm_to_nca,62,source_train,3664,ncm::CY25-05_1-#1 ncm::CY25-05_1-#10 ncm::CY25-05_1-#11 ncm::CY25-05_1-#12 ncm::CY25-05_1-#13 ncm::CY25-05_1-#14 ncm::CY25-05_1-#15 ncm::CY25-05_1-#2 ncm::CY25-05_1-#3 ncm::CY25-05_1-#4 ncm::CY25-05_1-#5 ncm::CY25-05_1-#6 ncm::CY25-05_1-#7 ncm::CY25-05_1-#8 ncm::CY25-05_1-#9,1.0,480.0,2,0.0,0.0
+tju_ncm_to_nca,62,source_selection,768,ncm::CY25-05_1-#20 ncm::CY25-05_1-#21 ncm::CY25-05_1-#22 ncm::CY25-05_1-#23,1.0,193.0,2,0.0,0.0
+tju_ncm_to_nca,62,old_test,1059,ncm::CY25-05_1-#16 ncm::CY25-05_1-#17 ncm::CY25-05_1-#18 ncm::CY25-05_1-#19,1.0,343.0,2,0.0,0.0
+tju_ncm_to_nca,62,update,1193,nca::CY25-05_1-#1 nca::CY25-05_1-#10 nca::CY25-05_1-#11 nca::CY25-05_1-#12 nca::CY25-05_1-#2 nca::CY25-05_1-#3 nca::CY25-05_1-#4 nca::CY25-05_1-#5 nca::CY25-05_1-#6 nca::CY25-05_1-#7 nca::CY25-05_1-#8 nca::CY25-05_1-#9,1.0,124.0,2,0.0,0.0
+tju_ncm_to_nca,62,selection,393,nca::CY25-05_1-#1 nca::CY25-05_1-#10 nca::CY25-05_1-#11 nca::CY25-05_1-#12 nca::CY25-05_1-#2 nca::CY25-05_1-#3 nca::CY25-05_1-#4 nca::CY25-05_1-#5 nca::CY25-05_1-#6 nca::CY25-05_1-#7 nca::CY25-05_1-#8 nca::CY25-05_1-#9,65.0,165.0,2,0.0,0.0
+tju_ncm_to_nca,62,qualification_holdout,415,nca::CY25-05_1-#1 nca::CY25-05_1-#10 nca::CY25-05_1-#11 nca::CY25-05_1-#12 nca::CY25-05_1-#2 nca::CY25-05_1-#3 nca::CY25-05_1-#4 nca::CY25-05_1-#5 nca::CY25-05_1-#6 nca::CY25-05_1-#7 nca::CY25-05_1-#8 nca::CY25-05_1-#9,86.0,208.0,2,0.0,0.0
+tju_ncm_to_nca,62,test,1277,nca::CY25-05_1-#13 nca::CY25-05_1-#14 nca::CY25-05_1-#15 nca::CY25-05_1-#16 nca::CY25-05_1-#17 nca::CY25-05_1-#18 nca::CY25-05_1-#19,1.0,194.0,2,0.0,0.0
+tju_ncm_to_nca,72,source_train,3664,ncm::CY25-05_1-#1 ncm::CY25-05_1-#10 ncm::CY25-05_1-#11 ncm::CY25-05_1-#12 ncm::CY25-05_1-#13 ncm::CY25-05_1-#14 ncm::CY25-05_1-#15 ncm::CY25-05_1-#2 ncm::CY25-05_1-#3 ncm::CY25-05_1-#4 ncm::CY25-05_1-#5 ncm::CY25-05_1-#6 ncm::CY25-05_1-#7 ncm::CY25-05_1-#8 ncm::CY25-05_1-#9,1.0,480.0,2,0.0,0.0
+tju_ncm_to_nca,72,source_selection,768,ncm::CY25-05_1-#20 ncm::CY25-05_1-#21 ncm::CY25-05_1-#22 ncm::CY25-05_1-#23,1.0,193.0,2,0.0,0.0
+tju_ncm_to_nca,72,old_test,1059,ncm::CY25-05_1-#16 ncm::CY25-05_1-#17 ncm::CY25-05_1-#18 ncm::CY25-05_1-#19,1.0,343.0,2,0.0,0.0
+tju_ncm_to_nca,72,update,1193,nca::CY25-05_1-#1 nca::CY25-05_1-#10 nca::CY25-05_1-#11 nca::CY25-05_1-#12 nca::CY25-05_1-#2 nca::CY25-05_1-#3 nca::CY25-05_1-#4 nca::CY25-05_1-#5 nca::CY25-05_1-#6 nca::CY25-05_1-#7 nca::CY25-05_1-#8 nca::CY25-05_1-#9,1.0,124.0,2,0.0,0.0
+tju_ncm_to_nca,72,selection,393,nca::CY25-05_1-#1 nca::CY25-05_1-#10 nca::CY25-05_1-#11 nca::CY25-05_1-#12 nca::CY25-05_1-#2 nca::CY25-05_1-#3 nca::CY25-05_1-#4 nca::CY25-05_1-#5 nca::CY25-05_1-#6 nca::CY25-05_1-#7 nca::CY25-05_1-#8 nca::CY25-05_1-#9,65.0,165.0,2,0.0,0.0
+tju_ncm_to_nca,72,qualification_holdout,415,nca::CY25-05_1-#1 nca::CY25-05_1-#10 nca::CY25-05_1-#11 nca::CY25-05_1-#12 nca::CY25-05_1-#2 nca::CY25-05_1-#3 nca::CY25-05_1-#4 nca::CY25-05_1-#5 nca::CY25-05_1-#6 nca::CY25-05_1-#7 nca::CY25-05_1-#8 nca::CY25-05_1-#9,86.0,208.0,2,0.0,0.0
+tju_ncm_to_nca,72,test,1277,nca::CY25-05_1-#13 nca::CY25-05_1-#14 nca::CY25-05_1-#15 nca::CY25-05_1-#16 nca::CY25-05_1-#17 nca::CY25-05_1-#18 nca::CY25-05_1-#19,1.0,194.0,2,0.0,0.0
+tju_ncm_to_nca,82,source_train,3664,ncm::CY25-05_1-#1 ncm::CY25-05_1-#10 ncm::CY25-05_1-#11 ncm::CY25-05_1-#12 ncm::CY25-05_1-#13 ncm::CY25-05_1-#14 ncm::CY25-05_1-#15 ncm::CY25-05_1-#2 ncm::CY25-05_1-#3 ncm::CY25-05_1-#4 ncm::CY25-05_1-#5 ncm::CY25-05_1-#6 ncm::CY25-05_1-#7 ncm::CY25-05_1-#8 ncm::CY25-05_1-#9,1.0,480.0,2,0.0,0.0
+tju_ncm_to_nca,82,source_selection,768,ncm::CY25-05_1-#20 ncm::CY25-05_1-#21 ncm::CY25-05_1-#22 ncm::CY25-05_1-#23,1.0,193.0,2,0.0,0.0
+tju_ncm_to_nca,82,old_test,1059,ncm::CY25-05_1-#16 ncm::CY25-05_1-#17 ncm::CY25-05_1-#18 ncm::CY25-05_1-#19,1.0,343.0,2,0.0,0.0
+tju_ncm_to_nca,82,update,1193,nca::CY25-05_1-#1 nca::CY25-05_1-#10 nca::CY25-05_1-#11 nca::CY25-05_1-#12 nca::CY25-05_1-#2 nca::CY25-05_1-#3 nca::CY25-05_1-#4 nca::CY25-05_1-#5 nca::CY25-05_1-#6 nca::CY25-05_1-#7 nca::CY25-05_1-#8 nca::CY25-05_1-#9,1.0,124.0,2,0.0,0.0
+tju_ncm_to_nca,82,selection,393,nca::CY25-05_1-#1 nca::CY25-05_1-#10 nca::CY25-05_1-#11 nca::CY25-05_1-#12 nca::CY25-05_1-#2 nca::CY25-05_1-#3 nca::CY25-05_1-#4 nca::CY25-05_1-#5 nca::CY25-05_1-#6 nca::CY25-05_1-#7 nca::CY25-05_1-#8 nca::CY25-05_1-#9,65.0,165.0,2,0.0,0.0
+tju_ncm_to_nca,82,qualification_holdout,415,nca::CY25-05_1-#1 nca::CY25-05_1-#10 nca::CY25-05_1-#11 nca::CY25-05_1-#12 nca::CY25-05_1-#2 nca::CY25-05_1-#3 nca::CY25-05_1-#4 nca::CY25-05_1-#5 nca::CY25-05_1-#6 nca::CY25-05_1-#7 nca::CY25-05_1-#8 nca::CY25-05_1-#9,86.0,208.0,2,0.0,0.0
+tju_ncm_to_nca,82,test,1277,nca::CY25-05_1-#13 nca::CY25-05_1-#14 nca::CY25-05_1-#15 nca::CY25-05_1-#16 nca::CY25-05_1-#17 nca::CY25-05_1-#18 nca::CY25-05_1-#19,1.0,194.0,2,0.0,0.0
+tju_nca_to_ncm,42,source_train,2001,nca::CY25-05_1-#1 nca::CY25-05_1-#10 nca::CY25-05_1-#11 nca::CY25-05_1-#12 nca::CY25-05_1-#2 nca::CY25-05_1-#3 nca::CY25-05_1-#4 nca::CY25-05_1-#5 nca::CY25-05_1-#6 nca::CY25-05_1-#7 nca::CY25-05_1-#8 nca::CY25-05_1-#9,1.0,208.0,2,0.0,0.0
+tju_nca_to_ncm,42,source_selection,536,nca::CY25-05_1-#17 nca::CY25-05_1-#18 nca::CY25-05_1-#19,1.0,193.0,2,0.0,0.0
+tju_nca_to_ncm,42,old_test,741,nca::CY25-05_1-#13 nca::CY25-05_1-#14 nca::CY25-05_1-#15 nca::CY25-05_1-#16,1.0,194.0,2,0.0,0.0
+tju_nca_to_ncm,42,update,2194,ncm::CY25-05_1-#1 ncm::CY25-05_1-#10 ncm::CY25-05_1-#11 ncm::CY25-05_1-#12 ncm::CY25-05_1-#13 ncm::CY25-05_1-#14 ncm::CY25-05_1-#15 ncm::CY25-05_1-#2 ncm::CY25-05_1-#3 ncm::CY25-05_1-#4 ncm::CY25-05_1-#5 ncm::CY25-05_1-#6 ncm::CY25-05_1-#7 ncm::CY25-05_1-#8 ncm::CY25-05_1-#9,1.0,288.0,2,0.0,0.0
+tju_nca_to_ncm,42,selection,729,ncm::CY25-05_1-#1 ncm::CY25-05_1-#10 ncm::CY25-05_1-#11 ncm::CY25-05_1-#12 ncm::CY25-05_1-#13 ncm::CY25-05_1-#14 ncm::CY25-05_1-#15 ncm::CY25-05_1-#2 ncm::CY25-05_1-#3 ncm::CY25-05_1-#4 ncm::CY25-05_1-#5 ncm::CY25-05_1-#6 ncm::CY25-05_1-#7 ncm::CY25-05_1-#8 ncm::CY25-05_1-#9,26.0,384.0,2,0.0,0.0
+tju_nca_to_ncm,42,qualification_holdout,741,ncm::CY25-05_1-#1 ncm::CY25-05_1-#10 ncm::CY25-05_1-#11 ncm::CY25-05_1-#12 ncm::CY25-05_1-#13 ncm::CY25-05_1-#14 ncm::CY25-05_1-#15 ncm::CY25-05_1-#2 ncm::CY25-05_1-#3 ncm::CY25-05_1-#4 ncm::CY25-05_1-#5 ncm::CY25-05_1-#6 ncm::CY25-05_1-#7 ncm::CY25-05_1-#8 ncm::CY25-05_1-#9,34.0,480.0,2,0.0,0.0
+tju_nca_to_ncm,42,test,1827,ncm::CY25-05_1-#16 ncm::CY25-05_1-#17 ncm::CY25-05_1-#18 ncm::CY25-05_1-#19 ncm::CY25-05_1-#20 ncm::CY25-05_1-#21 ncm::CY25-05_1-#22 ncm::CY25-05_1-#23,1.0,343.0,2,0.0,0.0
+tju_nca_to_ncm,52,source_train,2001,nca::CY25-05_1-#1 nca::CY25-05_1-#10 nca::CY25-05_1-#11 nca::CY25-05_1-#12 nca::CY25-05_1-#2 nca::CY25-05_1-#3 nca::CY25-05_1-#4 nca::CY25-05_1-#5 nca::CY25-05_1-#6 nca::CY25-05_1-#7 nca::CY25-05_1-#8 nca::CY25-05_1-#9,1.0,208.0,2,0.0,0.0
+tju_nca_to_ncm,52,source_selection,536,nca::CY25-05_1-#17 nca::CY25-05_1-#18 nca::CY25-05_1-#19,1.0,193.0,2,0.0,0.0
+tju_nca_to_ncm,52,old_test,741,nca::CY25-05_1-#13 nca::CY25-05_1-#14 nca::CY25-05_1-#15 nca::CY25-05_1-#16,1.0,194.0,2,0.0,0.0
+tju_nca_to_ncm,52,update,2194,ncm::CY25-05_1-#1 ncm::CY25-05_1-#10 ncm::CY25-05_1-#11 ncm::CY25-05_1-#12 ncm::CY25-05_1-#13 ncm::CY25-05_1-#14 ncm::CY25-05_1-#15 ncm::CY25-05_1-#2 ncm::CY25-05_1-#3 ncm::CY25-05_1-#4 ncm::CY25-05_1-#5 ncm::CY25-05_1-#6 ncm::CY25-05_1-#7 ncm::CY25-05_1-#8 ncm::CY25-05_1-#9,1.0,288.0,2,0.0,0.0
+tju_nca_to_ncm,52,selection,729,ncm::CY25-05_1-#1 ncm::CY25-05_1-#10 ncm::CY25-05_1-#11 ncm::CY25-05_1-#12 ncm::CY25-05_1-#13 ncm::CY25-05_1-#14 ncm::CY25-05_1-#15 ncm::CY25-05_1-#2 ncm::CY25-05_1-#3 ncm::CY25-05_1-#4 ncm::CY25-05_1-#5 ncm::CY25-05_1-#6 ncm::CY25-05_1-#7 ncm::CY25-05_1-#8 ncm::CY25-05_1-#9,26.0,384.0,2,0.0,0.0
+tju_nca_to_ncm,52,qualification_holdout,741,ncm::CY25-05_1-#1 ncm::CY25-05_1-#10 ncm::CY25-05_1-#11 ncm::CY25-05_1-#12 ncm::CY25-05_1-#13 ncm::CY25-05_1-#14 ncm::CY25-05_1-#15 ncm::CY25-05_1-#2 ncm::CY25-05_1-#3 ncm::CY25-05_1-#4 ncm::CY25-05_1-#5 ncm::CY25-05_1-#6 ncm::CY25-05_1-#7 ncm::CY25-05_1-#8 ncm::CY25-05_1-#9,34.0,480.0,2,0.0,0.0
+tju_nca_to_ncm,52,test,1827,ncm::CY25-05_1-#16 ncm::CY25-05_1-#17 ncm::CY25-05_1-#18 ncm::CY25-05_1-#19 ncm::CY25-05_1-#20 ncm::CY25-05_1-#21 ncm::CY25-05_1-#22 ncm::CY25-05_1-#23,1.0,343.0,2,0.0,0.0
+tju_nca_to_ncm,62,source_train,2001,nca::CY25-05_1-#1 nca::CY25-05_1-#10 nca::CY25-05_1-#11 nca::CY25-05_1-#12 nca::CY25-05_1-#2 nca::CY25-05_1-#3 nca::CY25-05_1-#4 nca::CY25-05_1-#5 nca::CY25-05_1-#6 nca::CY25-05_1-#7 nca::CY25-05_1-#8 nca::CY25-05_1-#9,1.0,208.0,2,0.0,0.0
+tju_nca_to_ncm,62,source_selection,536,nca::CY25-05_1-#17 nca::CY25-05_1-#18 nca::CY25-05_1-#19,1.0,193.0,2,0.0,0.0
+tju_nca_to_ncm,62,old_test,741,nca::CY25-05_1-#13 nca::CY25-05_1-#14 nca::CY25-05_1-#15 nca::CY25-05_1-#16,1.0,194.0,2,0.0,0.0
+tju_nca_to_ncm,62,update,2194,ncm::CY25-05_1-#1 ncm::CY25-05_1-#10 ncm::CY25-05_1-#11 ncm::CY25-05_1-#12 ncm::CY25-05_1-#13 ncm::CY25-05_1-#14 ncm::CY25-05_1-#15 ncm::CY25-05_1-#2 ncm::CY25-05_1-#3 ncm::CY25-05_1-#4 ncm::CY25-05_1-#5 ncm::CY25-05_1-#6 ncm::CY25-05_1-#7 ncm::CY25-05_1-#8 ncm::CY25-05_1-#9,1.0,288.0,2,0.0,0.0
+tju_nca_to_ncm,62,selection,729,ncm::CY25-05_1-#1 ncm::CY25-05_1-#10 ncm::CY25-05_1-#11 ncm::CY25-05_1-#12 ncm::CY25-05_1-#13 ncm::CY25-05_1-#14 ncm::CY25-05_1-#15 ncm::CY25-05_1-#2 ncm::CY25-05_1-#3 ncm::CY25-05_1-#4 ncm::CY25-05_1-#5 ncm::CY25-05_1-#6 ncm::CY25-05_1-#7 ncm::CY25-05_1-#8 ncm::CY25-05_1-#9,26.0,384.0,2,0.0,0.0
+tju_nca_to_ncm,62,qualification_holdout,741,ncm::CY25-05_1-#1 ncm::CY25-05_1-#10 ncm::CY25-05_1-#11 ncm::CY25-05_1-#12 ncm::CY25-05_1-#13 ncm::CY25-05_1-#14 ncm::CY25-05_1-#15 ncm::CY25-05_1-#2 ncm::CY25-05_1-#3 ncm::CY25-05_1-#4 ncm::CY25-05_1-#5 ncm::CY25-05_1-#6 ncm::CY25-05_1-#7 ncm::CY25-05_1-#8 ncm::CY25-05_1-#9,34.0,480.0,2,0.0,0.0
+tju_nca_to_ncm,62,test,1827,ncm::CY25-05_1-#16 ncm::CY25-05_1-#17 ncm::CY25-05_1-#18 ncm::CY25-05_1-#19 ncm::CY25-05_1-#20 ncm::CY25-05_1-#21 ncm::CY25-05_1-#22 ncm::CY25-05_1-#23,1.0,343.0,2,0.0,0.0
+tju_nca_to_ncm,72,source_train,2001,nca::CY25-05_1-#1 nca::CY25-05_1-#10 nca::CY25-05_1-#11 nca::CY25-05_1-#12 nca::CY25-05_1-#2 nca::CY25-05_1-#3 nca::CY25-05_1-#4 nca::CY25-05_1-#5 nca::CY25-05_1-#6 nca::CY25-05_1-#7 nca::CY25-05_1-#8 nca::CY25-05_1-#9,1.0,208.0,2,0.0,0.0
+tju_nca_to_ncm,72,source_selection,536,nca::CY25-05_1-#17 nca::CY25-05_1-#18 nca::CY25-05_1-#19,1.0,193.0,2,0.0,0.0
+tju_nca_to_ncm,72,old_test,741,nca::CY25-05_1-#13 nca::CY25-05_1-#14 nca::CY25-05_1-#15 nca::CY25-05_1-#16,1.0,194.0,2,0.0,0.0
+tju_nca_to_ncm,72,update,2194,ncm::CY25-05_1-#1 ncm::CY25-05_1-#10 ncm::CY25-05_1-#11 ncm::CY25-05_1-#12 ncm::CY25-05_1-#13 ncm::CY25-05_1-#14 ncm::CY25-05_1-#15 ncm::CY25-05_1-#2 ncm::CY25-05_1-#3 ncm::CY25-05_1-#4 ncm::CY25-05_1-#5 ncm::CY25-05_1-#6 ncm::CY25-05_1-#7 ncm::CY25-05_1-#8 ncm::CY25-05_1-#9,1.0,288.0,2,0.0,0.0
+tju_nca_to_ncm,72,selection,729,ncm::CY25-05_1-#1 ncm::CY25-05_1-#10 ncm::CY25-05_1-#11 ncm::CY25-05_1-#12 ncm::CY25-05_1-#13 ncm::CY25-05_1-#14 ncm::CY25-05_1-#15 ncm::CY25-05_1-#2 ncm::CY25-05_1-#3 ncm::CY25-05_1-#4 ncm::CY25-05_1-#5 ncm::CY25-05_1-#6 ncm::CY25-05_1-#7 ncm::CY25-05_1-#8 ncm::CY25-05_1-#9,26.0,384.0,2,0.0,0.0
+tju_nca_to_ncm,72,qualification_holdout,741,ncm::CY25-05_1-#1 ncm::CY25-05_1-#10 ncm::CY25-05_1-#11 ncm::CY25-05_1-#12 ncm::CY25-05_1-#13 ncm::CY25-05_1-#14 ncm::CY25-05_1-#15 ncm::CY25-05_1-#2 ncm::CY25-05_1-#3 ncm::CY25-05_1-#4 ncm::CY25-05_1-#5 ncm::CY25-05_1-#6 ncm::CY25-05_1-#7 ncm::CY25-05_1-#8 ncm::CY25-05_1-#9,34.0,480.0,2,0.0,0.0
+tju_nca_to_ncm,72,test,1827,ncm::CY25-05_1-#16 ncm::CY25-05_1-#17 ncm::CY25-05_1-#18 ncm::CY25-05_1-#19 ncm::CY25-05_1-#20 ncm::CY25-05_1-#21 ncm::CY25-05_1-#22 ncm::CY25-05_1-#23,1.0,343.0,2,0.0,0.0
+tju_nca_to_ncm,82,source_train,2001,nca::CY25-05_1-#1 nca::CY25-05_1-#10 nca::CY25-05_1-#11 nca::CY25-05_1-#12 nca::CY25-05_1-#2 nca::CY25-05_1-#3 nca::CY25-05_1-#4 nca::CY25-05_1-#5 nca::CY25-05_1-#6 nca::CY25-05_1-#7 nca::CY25-05_1-#8 nca::CY25-05_1-#9,1.0,208.0,2,0.0,0.0
+tju_nca_to_ncm,82,source_selection,536,nca::CY25-05_1-#17 nca::CY25-05_1-#18 nca::CY25-05_1-#19,1.0,193.0,2,0.0,0.0
+tju_nca_to_ncm,82,old_test,741,nca::CY25-05_1-#13 nca::CY25-05_1-#14 nca::CY25-05_1-#15 nca::CY25-05_1-#16,1.0,194.0,2,0.0,0.0
+tju_nca_to_ncm,82,update,2194,ncm::CY25-05_1-#1 ncm::CY25-05_1-#10 ncm::CY25-05_1-#11 ncm::CY25-05_1-#12 ncm::CY25-05_1-#13 ncm::CY25-05_1-#14 ncm::CY25-05_1-#15 ncm::CY25-05_1-#2 ncm::CY25-05_1-#3 ncm::CY25-05_1-#4 ncm::CY25-05_1-#5 ncm::CY25-05_1-#6 ncm::CY25-05_1-#7 ncm::CY25-05_1-#8 ncm::CY25-05_1-#9,1.0,288.0,2,0.0,0.0
+tju_nca_to_ncm,82,selection,729,ncm::CY25-05_1-#1 ncm::CY25-05_1-#10 ncm::CY25-05_1-#11 ncm::CY25-05_1-#12 ncm::CY25-05_1-#13 ncm::CY25-05_1-#14 ncm::CY25-05_1-#15 ncm::CY25-05_1-#2 ncm::CY25-05_1-#3 ncm::CY25-05_1-#4 ncm::CY25-05_1-#5 ncm::CY25-05_1-#6 ncm::CY25-05_1-#7 ncm::CY25-05_1-#8 ncm::CY25-05_1-#9,26.0,384.0,2,0.0,0.0
+tju_nca_to_ncm,82,qualification_holdout,741,ncm::CY25-05_1-#1 ncm::CY25-05_1-#10 ncm::CY25-05_1-#11 ncm::CY25-05_1-#12 ncm::CY25-05_1-#13 ncm::CY25-05_1-#14 ncm::CY25-05_1-#15 ncm::CY25-05_1-#2 ncm::CY25-05_1-#3 ncm::CY25-05_1-#4 ncm::CY25-05_1-#5 ncm::CY25-05_1-#6 ncm::CY25-05_1-#7 ncm::CY25-05_1-#8 ncm::CY25-05_1-#9,34.0,480.0,2,0.0,0.0
+tju_nca_to_ncm,82,test,1827,ncm::CY25-05_1-#16 ncm::CY25-05_1-#17 ncm::CY25-05_1-#18 ncm::CY25-05_1-#19 ncm::CY25-05_1-#20 ncm::CY25-05_1-#21 ncm::CY25-05_1-#22 ncm::CY25-05_1-#23,1.0,343.0,2,0.0,0.0
+mic_hot,42,source_train,546,01 13,1.0,319.0,3,0.0,0.0
+mic_hot,42,source_selection,181,01 13,228.0,425.0,3,0.0,0.0
+mic_hot,42,old_test,184,01 13,303.0,532.0,3,0.0,0.0
+mic_hot,42,update,136,03 15,1.0,85.0,3,0.0,0.0
+mic_hot,42,selection,54,03 15,52.0,119.0,3,0.0,0.0
+mic_hot,42,qualification_holdout,27,03 15,72.0,136.0,3,0.0,0.0
+mic_hot,42,test,57,03 15,82.0,171.0,3,0.0,0.0
+mic_hot,52,source_train,546,01 13,1.0,319.0,3,0.0,0.0
+mic_hot,52,source_selection,181,01 13,228.0,425.0,3,0.0,0.0
+mic_hot,52,old_test,184,01 13,303.0,532.0,3,0.0,0.0
+mic_hot,52,update,136,03 15,1.0,85.0,3,0.0,0.0
+mic_hot,52,selection,54,03 15,52.0,119.0,3,0.0,0.0
+mic_hot,52,qualification_holdout,27,03 15,72.0,136.0,3,0.0,0.0
+mic_hot,52,test,57,03 15,82.0,171.0,3,0.0,0.0
+mic_hot,62,source_train,546,01 13,1.0,319.0,3,0.0,0.0
+mic_hot,62,source_selection,181,01 13,228.0,425.0,3,0.0,0.0
+mic_hot,62,old_test,184,01 13,303.0,532.0,3,0.0,0.0
+mic_hot,62,update,136,03 15,1.0,85.0,3,0.0,0.0
+mic_hot,62,selection,54,03 15,52.0,119.0,3,0.0,0.0
+mic_hot,62,qualification_holdout,27,03 15,72.0,136.0,3,0.0,0.0
+mic_hot,62,test,57,03 15,82.0,171.0,3,0.0,0.0
+mic_hot,72,source_train,546,01 13,1.0,319.0,3,0.0,0.0
+mic_hot,72,source_selection,181,01 13,228.0,425.0,3,0.0,0.0
+mic_hot,72,old_test,184,01 13,303.0,532.0,3,0.0,0.0
+mic_hot,72,update,136,03 15,1.0,85.0,3,0.0,0.0
+mic_hot,72,selection,54,03 15,52.0,119.0,3,0.0,0.0
+mic_hot,72,qualification_holdout,27,03 15,72.0,136.0,3,0.0,0.0
+mic_hot,72,test,57,03 15,82.0,171.0,3,0.0,0.0
+mic_hot,82,source_train,546,01 13,1.0,319.0,3,0.0,0.0
+mic_hot,82,source_selection,181,01 13,228.0,425.0,3,0.0,0.0
+mic_hot,82,old_test,184,01 13,303.0,532.0,3,0.0,0.0
+mic_hot,82,update,136,03 15,1.0,85.0,3,0.0,0.0
+mic_hot,82,selection,54,03 15,52.0,119.0,3,0.0,0.0
+mic_hot,82,qualification_holdout,27,03 15,72.0,136.0,3,0.0,0.0
+mic_hot,82,test,57,03 15,82.0,171.0,3,0.0,0.0
+mic_cold,42,source_train,546,01 13,1.0,319.0,3,0.0,0.0
+mic_cold,42,source_selection,181,01 13,228.0,425.0,3,0.0,0.0
+mic_cold,42,old_test,184,01 13,303.0,532.0,3,0.0,0.0
+mic_cold,42,update,372,02 14,1.0,226.0,3,0.0,0.0
+mic_cold,42,selection,148,02 14,147.0,316.0,3,0.0,0.0
+mic_cold,42,qualification_holdout,74,02 14,205.0,361.0,3,0.0,0.0
+mic_cold,42,test,151,02 14,234.0,452.0,3,0.0,0.0
+mic_cold,52,source_train,546,01 13,1.0,319.0,3,0.0,0.0
+mic_cold,52,source_selection,181,01 13,228.0,425.0,3,0.0,0.0
+mic_cold,52,old_test,184,01 13,303.0,532.0,3,0.0,0.0
+mic_cold,52,update,372,02 14,1.0,226.0,3,0.0,0.0
+mic_cold,52,selection,148,02 14,147.0,316.0,3,0.0,0.0
+mic_cold,52,qualification_holdout,74,02 14,205.0,361.0,3,0.0,0.0
+mic_cold,52,test,151,02 14,234.0,452.0,3,0.0,0.0
+mic_cold,62,source_train,546,01 13,1.0,319.0,3,0.0,0.0
+mic_cold,62,source_selection,181,01 13,228.0,425.0,3,0.0,0.0
+mic_cold,62,old_test,184,01 13,303.0,532.0,3,0.0,0.0
+mic_cold,62,update,372,02 14,1.0,226.0,3,0.0,0.0
+mic_cold,62,selection,148,02 14,147.0,316.0,3,0.0,0.0
+mic_cold,62,qualification_holdout,74,02 14,205.0,361.0,3,0.0,0.0
+mic_cold,62,test,151,02 14,234.0,452.0,3,0.0,0.0
+mic_cold,72,source_train,546,01 13,1.0,319.0,3,0.0,0.0
+mic_cold,72,source_selection,181,01 13,228.0,425.0,3,0.0,0.0
+mic_cold,72,old_test,184,01 13,303.0,532.0,3,0.0,0.0
+mic_cold,72,update,372,02 14,1.0,226.0,3,0.0,0.0
+mic_cold,72,selection,148,02 14,147.0,316.0,3,0.0,0.0
+mic_cold,72,qualification_holdout,74,02 14,205.0,361.0,3,0.0,0.0
+mic_cold,72,test,151,02 14,234.0,452.0,3,0.0,0.0
+mic_cold,82,source_train,546,01 13,1.0,319.0,3,0.0,0.0
+mic_cold,82,source_selection,181,01 13,228.0,425.0,3,0.0,0.0
+mic_cold,82,old_test,184,01 13,303.0,532.0,3,0.0,0.0
+mic_cold,82,update,372,02 14,1.0,226.0,3,0.0,0.0
+mic_cold,82,selection,148,02 14,147.0,316.0,3,0.0,0.0
+mic_cold,82,qualification_holdout,74,02 14,205.0,361.0,3,0.0,0.0
+mic_cold,82,test,151,02 14,234.0,452.0,3,0.0,0.0
+mic_dod,42,source_train,227,01,1.0,227.0,3,0.0,0.0
+mic_dod,42,source_selection,75,01,228.0,302.0,3,0.0,0.0
+mic_dod,42,old_test,77,01,303.0,379.0,3,0.0,0.0
+mic_dod,42,update,266,13,1.0,266.0,3,0.0,0.0
+mic_dod,42,selection,106,13,267.0,372.0,3,0.0,0.0
+mic_dod,42,qualification_holdout,53,13,373.0,425.0,3,0.0,0.0
+mic_dod,42,test,107,13,426.0,532.0,3,0.0,0.0
+mic_dod,52,source_train,227,01,1.0,227.0,3,0.0,0.0
+mic_dod,52,source_selection,75,01,228.0,302.0,3,0.0,0.0
+mic_dod,52,old_test,77,01,303.0,379.0,3,0.0,0.0
+mic_dod,52,update,266,13,1.0,266.0,3,0.0,0.0
+mic_dod,52,selection,106,13,267.0,372.0,3,0.0,0.0
+mic_dod,52,qualification_holdout,53,13,373.0,425.0,3,0.0,0.0
+mic_dod,52,test,107,13,426.0,532.0,3,0.0,0.0
+mic_dod,62,source_train,227,01,1.0,227.0,3,0.0,0.0
+mic_dod,62,source_selection,75,01,228.0,302.0,3,0.0,0.0
+mic_dod,62,old_test,77,01,303.0,379.0,3,0.0,0.0
+mic_dod,62,update,266,13,1.0,266.0,3,0.0,0.0
+mic_dod,62,selection,106,13,267.0,372.0,3,0.0,0.0
+mic_dod,62,qualification_holdout,53,13,373.0,425.0,3,0.0,0.0
+mic_dod,62,test,107,13,426.0,532.0,3,0.0,0.0
+mic_dod,72,source_train,227,01,1.0,227.0,3,0.0,0.0
+mic_dod,72,source_selection,75,01,228.0,302.0,3,0.0,0.0
+mic_dod,72,old_test,77,01,303.0,379.0,3,0.0,0.0
+mic_dod,72,update,266,13,1.0,266.0,3,0.0,0.0
+mic_dod,72,selection,106,13,267.0,372.0,3,0.0,0.0
+mic_dod,72,qualification_holdout,53,13,373.0,425.0,3,0.0,0.0
+mic_dod,72,test,107,13,426.0,532.0,3,0.0,0.0
+mic_dod,82,source_train,227,01,1.0,227.0,3,0.0,0.0
+mic_dod,82,source_selection,75,01,228.0,302.0,3,0.0,0.0
+mic_dod,82,old_test,77,01,303.0,379.0,3,0.0,0.0
+mic_dod,82,update,266,13,1.0,266.0,3,0.0,0.0
+mic_dod,82,selection,106,13,267.0,372.0,3,0.0,0.0
+mic_dod,82,qualification_holdout,53,13,373.0,425.0,3,0.0,0.0
+mic_dod,82,test,107,13,426.0,532.0,3,0.0,0.0
+mic_drive,42,source_train,319,13,1.0,319.0,3,0.0,0.0
+mic_drive,42,source_selection,106,13,320.0,425.0,3,0.0,0.0
+mic_drive,42,old_test,107,13,426.0,532.0,3,0.0,0.0
+mic_drive,42,update,225,19,1.0,225.0,3,0.0,0.0
+mic_drive,42,selection,90,19,226.0,315.0,3,0.0,0.0
+mic_drive,42,qualification_holdout,45,19,316.0,360.0,3,0.0,0.0
+mic_drive,42,test,90,19,361.0,450.0,3,0.0,0.0
+mic_drive,52,source_train,319,13,1.0,319.0,3,0.0,0.0
+mic_drive,52,source_selection,106,13,320.0,425.0,3,0.0,0.0
+mic_drive,52,old_test,107,13,426.0,532.0,3,0.0,0.0
+mic_drive,52,update,225,19,1.0,225.0,3,0.0,0.0
+mic_drive,52,selection,90,19,226.0,315.0,3,0.0,0.0
+mic_drive,52,qualification_holdout,45,19,316.0,360.0,3,0.0,0.0
+mic_drive,52,test,90,19,361.0,450.0,3,0.0,0.0
+mic_drive,62,source_train,319,13,1.0,319.0,3,0.0,0.0
+mic_drive,62,source_selection,106,13,320.0,425.0,3,0.0,0.0
+mic_drive,62,old_test,107,13,426.0,532.0,3,0.0,0.0
+mic_drive,62,update,225,19,1.0,225.0,3,0.0,0.0
+mic_drive,62,selection,90,19,226.0,315.0,3,0.0,0.0
+mic_drive,62,qualification_holdout,45,19,316.0,360.0,3,0.0,0.0
+mic_drive,62,test,90,19,361.0,450.0,3,0.0,0.0
+mic_drive,72,source_train,319,13,1.0,319.0,3,0.0,0.0
+mic_drive,72,source_selection,106,13,320.0,425.0,3,0.0,0.0
+mic_drive,72,old_test,107,13,426.0,532.0,3,0.0,0.0
+mic_drive,72,update,225,19,1.0,225.0,3,0.0,0.0
+mic_drive,72,selection,90,19,226.0,315.0,3,0.0,0.0
+mic_drive,72,qualification_holdout,45,19,316.0,360.0,3,0.0,0.0
+mic_drive,72,test,90,19,361.0,450.0,3,0.0,0.0
+mic_drive,82,source_train,319,13,1.0,319.0,3,0.0,0.0
+mic_drive,82,source_selection,106,13,320.0,425.0,3,0.0,0.0
+mic_drive,82,old_test,107,13,426.0,532.0,3,0.0,0.0
+mic_drive,82,update,225,19,1.0,225.0,3,0.0,0.0
+mic_drive,82,selection,90,19,226.0,315.0,3,0.0,0.0
+mic_drive,82,qualification_holdout,45,19,316.0,360.0,3,0.0,0.0
+mic_drive,82,test,90,19,361.0,450.0,3,0.0,0.0
+hust_vi,42,source_train,4182,1-1 1-2,,,2,,
+hust_vi,42,source_selection,4221,3-1 3-2,,,2,,
+hust_vi,42,old_test,3358,1-3 1-4,,,2,,
+hust_vi,42,update,2659,5-1 5-2,,,2,,
+hust_vi,42,selection,886,5-1 5-2,,,2,,
+hust_vi,42,qualification_holdout,888,5-1 5-2,,,2,,
+hust_vi,42,test,3720,7-1 7-2,,,2,,
+hust_vi,52,source_train,4182,1-1 1-2,,,2,,
+hust_vi,52,source_selection,4221,3-1 3-2,,,2,,
+hust_vi,52,old_test,3358,1-3 1-4,,,2,,
+hust_vi,52,update,2659,5-1 5-2,,,2,,
+hust_vi,52,selection,886,5-1 5-2,,,2,,
+hust_vi,52,qualification_holdout,888,5-1 5-2,,,2,,
+hust_vi,52,test,3720,7-1 7-2,,,2,,
+hust_vi,62,source_train,4182,1-1 1-2,,,2,,
+hust_vi,62,source_selection,4221,3-1 3-2,,,2,,
+hust_vi,62,old_test,3358,1-3 1-4,,,2,,
+hust_vi,62,update,2659,5-1 5-2,,,2,,
+hust_vi,62,selection,886,5-1 5-2,,,2,,
+hust_vi,62,qualification_holdout,888,5-1 5-2,,,2,,
+hust_vi,62,test,3720,7-1 7-2,,,2,,
+hust_vi,72,source_train,4182,1-1 1-2,,,2,,
+hust_vi,72,source_selection,4221,3-1 3-2,,,2,,
+hust_vi,72,old_test,3358,1-3 1-4,,,2,,
+hust_vi,72,update,2659,5-1 5-2,,,2,,
+hust_vi,72,selection,886,5-1 5-2,,,2,,
+hust_vi,72,qualification_holdout,888,5-1 5-2,,,2,,
+hust_vi,72,test,3720,7-1 7-2,,,2,,
+hust_vi,82,source_train,4182,1-1 1-2,,,2,,
+hust_vi,82,source_selection,4221,3-1 3-2,,,2,,
+hust_vi,82,old_test,3358,1-3 1-4,,,2,,
+hust_vi,82,update,2659,5-1 5-2,,,2,,
+hust_vi,82,selection,886,5-1 5-2,,,2,,
+hust_vi,82,qualification_holdout,888,5-1 5-2,,,2,,
+hust_vi,82,test,3720,7-1 7-2,,,2,,

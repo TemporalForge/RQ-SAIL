@@ -1,0 +1,184 @@
+# XJTU external protocol v1
+data:
+  raw_data_dir: data/raw/other/XJTU
+  processed_data_dir: data/processed_xjtu_v1
+  battery_ids:
+    - "2C_battery-1"
+    - "2C_battery-2"
+    - "2C_battery-3"
+    - "2C_battery-4"
+    - "2C_battery-5"
+    - "2C_battery-6"
+    - "2C_battery-7"
+    - "2C_battery-8"
+    - "3C_battery-1"
+    - "3C_battery-2"
+    - "3C_battery-3"
+    - "3C_battery-4"
+    - "3C_battery-5"
+    - "3C_battery-6"
+    - "3C_battery-7"
+    - "3C_battery-8"
+    - "3C_battery-9"
+    - "3C_battery-10"
+    - "3C_battery-11"
+    - "3C_battery-12"
+    - "3C_battery-13"
+    - "3C_battery-14"
+    - "3C_battery-15"
+    - "R2.5_battery-1"
+    - "R2.5_battery-2"
+    - "R2.5_battery-3"
+    - "R2.5_battery-4"
+    - "R2.5_battery-5"
+    - "R2.5_battery-6"
+    - "R2.5_battery-7"
+    - "R2.5_battery-8"
+    - "R3_battery-1"
+    - "R3_battery-2"
+    - "R3_battery-3"
+    - "R3_battery-4"
+    - "R3_battery-5"
+    - "R3_battery-6"
+    - "R3_battery-7"
+    - "R3_battery-8"
+
+dataset_info:
+  dataset_source: XJTU
+  dataset_family: XJTU
+  default_chemistry: NCM
+  default_operating_condition: unknown
+  battery_metadata:
+    "2C_battery-1": { chemistry: NCM, operating_condition: fixed_charge2c_discharge1c, domain_group: XJTU_FIXED_2C, batch_subdir: "Batch-1", file_name: "2C_battery-1.mat" }
+    "2C_battery-2": { chemistry: NCM, operating_condition: fixed_charge2c_discharge1c, domain_group: XJTU_FIXED_2C, batch_subdir: "Batch-1", file_name: "2C_battery-2.mat" }
+    "2C_battery-3": { chemistry: NCM, operating_condition: fixed_charge2c_discharge1c, domain_group: XJTU_FIXED_2C, batch_subdir: "Batch-1", file_name: "2C_battery-3.mat" }
+    "2C_battery-4": { chemistry: NCM, operating_condition: fixed_charge2c_discharge1c, domain_group: XJTU_FIXED_2C, batch_subdir: "Batch-1", file_name: "2C_battery-4.mat" }
+    "2C_battery-5": { chemistry: NCM, operating_condition: fixed_charge2c_discharge1c, domain_group: XJTU_FIXED_2C, batch_subdir: "Batch-1", file_name: "2C_battery-5.mat" }
+    "2C_battery-6": { chemistry: NCM, operating_condition: fixed_charge2c_discharge1c, domain_group: XJTU_FIXED_2C, batch_subdir: "Batch-1", file_name: "2C_battery-6.mat" }
+    "2C_battery-7": { chemistry: NCM, operating_condition: fixed_charge2c_discharge1c, domain_group: XJTU_FIXED_2C, batch_subdir: "Batch-1", file_name: "2C_battery-7.mat" }
+    "2C_battery-8": { chemistry: NCM, operating_condition: fixed_charge2c_discharge1c, domain_group: XJTU_FIXED_2C, batch_subdir: "Batch-1", file_name: "2C_battery-8.mat" }
+    "3C_battery-1": { chemistry: NCM, operating_condition: fixed_charge3c_discharge1c, domain_group: XJTU_FIXED_3C, batch_subdir: "Batch-2", file_name: "3C_battery-1.mat" }
+    "3C_battery-2": { chemistry: NCM, operating_condition: fixed_charge3c_discharge1c, domain_group: XJTU_FIXED_3C, batch_subdir: "Batch-2", file_name: "3C_battery-2.mat" }
+    "3C_battery-3": { chemistry: NCM, operating_condition: fixed_charge3c_discharge1c, domain_group: XJTU_FIXED_3C, batch_subdir: "Batch-2", file_name: "3C_battery-3.mat" }
+    "3C_battery-4": { chemistry: NCM, operating_condition: fixed_charge3c_discharge1c, domain_group: XJTU_FIXED_3C, batch_subdir: "Batch-2", file_name: "3C_battery-4.mat" }
+    "3C_battery-5": { chemistry: NCM, operating_condition: fixed_charge3c_discharge1c, domain_group: XJTU_FIXED_3C, batch_subdir: "Batch-2", file_name: "3C_battery-5.mat" }
+    "3C_battery-6": { chemistry: NCM, operating_condition: fixed_charge3c_discharge1c, domain_group: XJTU_FIXED_3C, batch_subdir: "Batch-2", file_name: "3C_battery-6.mat" }
+    "3C_battery-7": { chemistry: NCM, operating_condition: fixed_charge3c_discharge1c, domain_group: XJTU_FIXED_3C, batch_subdir: "Batch-2", file_name: "3C_battery-7.mat" }
+    "3C_battery-8": { chemistry: NCM, operating_condition: fixed_charge3c_discharge1c, domain_group: XJTU_FIXED_3C, batch_subdir: "Batch-2", file_name: "3C_battery-8.mat" }
+    "3C_battery-9": { chemistry: NCM, operating_condition: fixed_charge3c_discharge1c, domain_group: XJTU_FIXED_3C, batch_subdir: "Batch-2", file_name: "3C_battery-9.mat" }
+    "3C_battery-10": { chemistry: NCM, operating_condition: fixed_charge3c_discharge1c, domain_group: XJTU_FIXED_3C, batch_subdir: "Batch-2", file_name: "3C_battery-10.mat" }
+    "3C_battery-11": { chemistry: NCM, operating_condition: fixed_charge3c_discharge1c, domain_group: XJTU_FIXED_3C, batch_subdir: "Batch-2", file_name: "3C_battery-11.mat" }
+    "3C_battery-12": { chemistry: NCM, operating_condition: fixed_charge3c_discharge1c, domain_group: XJTU_FIXED_3C, batch_subdir: "Batch-2", file_name: "3C_battery-12.mat" }
+    "3C_battery-13": { chemistry: NCM, operating_condition: fixed_charge3c_discharge1c, domain_group: XJTU_FIXED_3C, batch_subdir: "Batch-2", file_name: "3C_battery-13.mat" }
+    "3C_battery-14": { chemistry: NCM, operating_condition: fixed_charge3c_discharge1c, domain_group: XJTU_FIXED_3C, batch_subdir: "Batch-2", file_name: "3C_battery-14.mat" }
+    "3C_battery-15": { chemistry: NCM, operating_condition: fixed_charge3c_discharge1c, domain_group: XJTU_FIXED_3C, batch_subdir: "Batch-2", file_name: "3C_battery-15.mat" }
+    "R2.5_battery-1": { chemistry: NCM, operating_condition: variable_discharge_r2p5, domain_group: XJTU_VARIABLE_R2P5, batch_subdir: "Batch-3", file_name: "R2.5_battery-1.mat" }
+    "R2.5_battery-2": { chemistry: NCM, operating_condition: variable_discharge_r2p5, domain_group: XJTU_VARIABLE_R2P5, batch_subdir: "Batch-3", file_name: "R2.5_battery-2.mat" }
+    "R2.5_battery-3": { chemistry: NCM, operating_condition: variable_discharge_r2p5, domain_group: XJTU_VARIABLE_R2P5, batch_subdir: "Batch-3", file_name: "R2.5_battery-3.mat" }
+    "R2.5_battery-4": { chemistry: NCM, operating_condition: variable_discharge_r2p5, domain_group: XJTU_VARIABLE_R2P5, batch_subdir: "Batch-3", file_name: "R2.5_battery-4.mat" }
+    "R2.5_battery-5": { chemistry: NCM, operating_condition: variable_discharge_r2p5, domain_group: XJTU_VARIABLE_R2P5, batch_subdir: "Batch-3", file_name: "R2.5_battery-5.mat" }
+    "R2.5_battery-6": { chemistry: NCM, operating_condition: variable_discharge_r2p5, domain_group: XJTU_VARIABLE_R2P5, batch_subdir: "Batch-3", file_name: "R2.5_battery-6.mat" }
+    "R2.5_battery-7": { chemistry: NCM, operating_condition: variable_discharge_r2p5, domain_group: XJTU_VARIABLE_R2P5, batch_subdir: "Batch-3", file_name: "R2.5_battery-7.mat" }
+    "R2.5_battery-8": { chemistry: NCM, operating_condition: variable_discharge_r2p5, domain_group: XJTU_VARIABLE_R2P5, batch_subdir: "Batch-3", file_name: "R2.5_battery-8.mat" }
+    "R3_battery-1": { chemistry: NCM, operating_condition: variable_discharge_r3, domain_group: XJTU_VARIABLE_R3, batch_subdir: "Batch-4", file_name: "R3_battery-1.mat" }
+    "R3_battery-2": { chemistry: NCM, operating_condition: variable_discharge_r3, domain_group: XJTU_VARIABLE_R3, batch_subdir: "Batch-4", file_name: "R3_battery-2.mat" }
+    "R3_battery-3": { chemistry: NCM, operating_condition: variable_discharge_r3, domain_group: XJTU_VARIABLE_R3, batch_subdir: "Batch-4", file_name: "R3_battery-3.mat" }
+    "R3_battery-4": { chemistry: NCM, operating_condition: variable_discharge_r3, domain_group: XJTU_VARIABLE_R3, batch_subdir: "Batch-4", file_name: "R3_battery-4.mat" }
+    "R3_battery-5": { chemistry: NCM, operating_condition: variable_discharge_r3, domain_group: XJTU_VARIABLE_R3, batch_subdir: "Batch-4", file_name: "R3_battery-5.mat" }
+    "R3_battery-6": { chemistry: NCM, operating_condition: variable_discharge_r3, domain_group: XJTU_VARIABLE_R3, batch_subdir: "Batch-4", file_name: "R3_battery-6.mat" }
+    "R3_battery-7": { chemistry: NCM, operating_condition: variable_discharge_r3, domain_group: XJTU_VARIABLE_R3, batch_subdir: "Batch-4", file_name: "R3_battery-7.mat" }
+    "R3_battery-8": { chemistry: NCM, operating_condition: variable_discharge_r3, domain_group: XJTU_VARIABLE_R3, batch_subdir: "Batch-4", file_name: "R3_battery-8.mat" }
+
+protocol:
+  version: "xjtu-v1"
+  description: "Fixed-protocol to structured-variable-protocol XJTU external validation split."
+  task1_split:
+    train_batteries:
+      - "2C_battery-1"
+      - "2C_battery-2"
+      - "2C_battery-3"
+      - "2C_battery-4"
+      - "2C_battery-5"
+      - "3C_battery-1"
+      - "3C_battery-2"
+      - "3C_battery-3"
+      - "3C_battery-4"
+      - "3C_battery-5"
+      - "3C_battery-6"
+      - "3C_battery-7"
+      - "3C_battery-8"
+      - "3C_battery-9"
+      - "3C_battery-10"
+    old_test_batteries:
+      - "2C_battery-6"
+      - "2C_battery-7"
+      - "3C_battery-11"
+      - "3C_battery-12"
+    val_batteries:
+      - "2C_battery-8"
+      - "3C_battery-13"
+      - "3C_battery-14"
+      - "3C_battery-15"
+    split_method: chronological
+  task2_split:
+    incremental_batteries:
+      - "R2.5_battery-1"
+      - "R2.5_battery-2"
+      - "R2.5_battery-3"
+      - "R2.5_battery-4"
+      - "R2.5_battery-5"
+      - "R2.5_battery-6"
+      - "R2.5_battery-7"
+      - "R2.5_battery-8"
+    train_ratio: 0.6
+    val_ratio: 0.2
+    holdout_ratio: 0.2
+    split_method: chronological
+  final_test_batteries:
+    - "R3_battery-1"
+    - "R3_battery-2"
+    - "R3_battery-3"
+    - "R3_battery-4"
+    - "R3_battery-5"
+    - "R3_battery-6"
+    - "R3_battery-7"
+    - "R3_battery-8"
+
+preprocessing:
+  sequence_length: 100
+  voltage_window:
+    min: 3.6
+    max: 4.1
+  normalization:
+    method: minmax
+    voltage_range: [2.0, 4.3]
+    current_range: [-7.0, 2.5]
+    temperature_range: [10.0, 55.0]
+    temperature_fill_value: 0.5
+  initial_capacity:
+    num_cycles: 5
+  soh:
+    eol_threshold: 0.8
+
+ic_extraction:
+  delta_v_min: 0.004
+  min_points: 20
+  voltage_upper_cutoff: 4.20
+  peak_voltage_min: 3.5
+  peak_voltage_max: 4.18
+  sg_window: 21
+  sg_polyorder: 3
+  fallback_strategy: zero
+
+parsing:
+  min_segment_points: 20
+  charge_current_threshold: 0.05
+  discharge_current_threshold: -0.05
+
+output:
+  save_format: pickle
+  save_metadata: true
+  metadata_files:
+    task1: metadata_task1.pkl
+    task2_clean: metadata_task2_clean.pkl
+    final_test: metadata_final_test.pkl

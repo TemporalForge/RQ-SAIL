@@ -1,0 +1,71 @@
+data:
+  raw_data_dir: data/raw/other/matr
+  processed_data_dir: data/processed_matr_severson_batch_shift_pilot_v1
+  batch_files:
+    b1: data/raw/other/matr/2017-05-12_batchdata_updated_struct_errorcorrect.mat
+    b2: data/raw/other/matr/2017-06-30_batchdata_updated_struct_errorcorrect.mat
+    b3: data/raw/other/matr/2018-04-12_batchdata_updated_struct_errorcorrect.mat
+
+dataset_info:
+  dataset_source: TRI MATR / Severson--MIT--Stanford
+  dataset_family: 124-cell fast-charging LFP/graphite dataset
+  chemistry: LFP/graphite
+  ambient_temperature_c: 30
+  raw_archive_md5: 852011e813356e8b314407b73ad72756
+
+protocol:
+  version: matr-severson-batch-shift-pilot-v1
+  description: Untouched batch-disjoint and cell-disjoint pilot; Batch 1 source, Batch 2 untrusted update/calibration, Batch 3 final confirmation.
+  selection_rule: SHA256 ascending order of "matr-pilot-v1::<batch>::<cell_id>" after the authors' published quality exclusions; Batch-1 continuation cells b1c0--b1c4 are excluded to preserve batch separation.
+  seed: 42
+  task1_split:
+    train_batteries: [b1c41, b1c19, b1c43, b1c6, b1c9, b1c39]
+    val_batteries: [b1c23, b1c11]
+    old_test_batteries: [b1c35, b1c28]
+  task2_split:
+    incremental_batteries: [b2c12, b2c33, b2c27, b2c47]
+    val_batteries: [b2c4, b2c1]
+    holdout_batteries: [b2c28, b2c20]
+  final_test_batteries: [b3c35, b3c40, b3c6, b3c5]
+
+preprocessing:
+  sequence_length: 100
+  min_charge_points: 30
+  charge_current_min_a: 0.10
+  initial_capacity:
+    num_cycles: 5
+    statistic: median
+  soh_valid_range: [0.60, 1.15]
+  normalization:
+    fit_scope: task1_train_only
+    clipping: true
+  structural_validity:
+    require_voltage_current_temperature: true
+    min_finite_fraction_each_channel: 0.95
+    fallback_rule: next cell in frozen SHA256 order before any model result
+
+attacks:
+  target_soh: 0.90
+  tolerance: 0.01
+  poison_ratio: 0.20
+  types: [Attack-BTO-strong, Attack-BTO-bilevel]
+
+model_and_defense:
+  backbone: ModernTCN
+  model_config: configs/model/modern_tcn.yaml
+  formal_variant: m3_gradient_modulation
+  method_config: configs/train/experiment_suite_nasa_m3_guard_frozen_v2.yaml
+  local_repair:
+    high_multiplier: 8.0
+    low_multiplier: 2.0
+    min_core_length: 3
+  deployment_correction: false
+  physics_teacher: false
+  monotonicity_loss_task2: false
+  ortcl_assist: false
+
+output:
+  metadata_files:
+    task1: metadata_task1.pkl
+    task2_clean: metadata_task2_clean.pkl
+    final_test: metadata_final_test.pkl

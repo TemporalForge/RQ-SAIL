@@ -1,0 +1,11 @@
+state,payload_bytes
+FP32 output-layer parameters,260
+FP32 full-model parameters,555524
+BN running means and variances,4096
+BN batch counters,64
+Complete model state,559684
+Representation and temporal reference,19048
+Two thresholds,16
+H/S evidence,32
+Version and schema IDs,66
+Initialization configuration,1086

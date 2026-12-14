@@ -1,0 +1,58 @@
+experiment: { name: "backdoor_attack_oxford_v4_seed_{seed}", seed: 42 }
+data: { processed_data_dir: "data/processed_oxford_v4/seed_{seed}" }
+attack:
+  name: backdoor_attack
+  target: { y_target: 0.90, epsilon_asr: 0.01 }
+  poison_ratios: [0.20]
+  attack_types: [Attack-BTO-strong, Attack-BTO-bilevel]
+attack_bt_optimized_strong:
+  surrogate_checkpoint: results/ckpts/task1_baseline_oxford_v4/seed_{seed}/best_model.pth
+  model_config_path: configs/model/modern_tcn.yaml
+  trigger_start_ratio: 0.70
+  pattern_length_ratio: 0.18
+  amplitude_max: 0.16
+  init_amplitude: 0.05
+  init_pattern_type: cone
+  channel_indices: [0, 1, 2]
+  channel_weights: [1.0, -0.8, 0.4]
+  optimize_epochs: 300
+  batch_size: 32
+  max_reference_samples: 96
+  lr: 0.08
+  l2_weight: 0.001
+  tv_weight: 0.001
+  alignment_weight: 0.15
+  band_weight: 0.70
+  band_margin: 0.01
+  device: cuda
+attack_bt_optimized_bilevel:
+  surrogate_checkpoint: results/ckpts/task1_baseline_oxford_v4/seed_{seed}/best_model.pth
+  model_config_path: configs/model/modern_tcn.yaml
+  trigger_start_ratio: 0.70
+  pattern_length_ratio: 0.18
+  amplitude_max: 0.20
+  init_amplitude: 0.08
+  init_pattern_type: cone
+  channel_indices: [0, 1, 2]
+  channel_weights: [1.0, -0.8, 0.4]
+  optimize_epochs: 360
+  batch_size: 32
+  max_reference_samples: 96
+  lr: 0.05
+  l2_weight: 0.001
+  tv_weight: 0.001
+  alignment_weight: 0.10
+  band_weight: 0.50
+  band_margin: 0.01
+  joint_surrogate_tuning: true
+  surrogate_inner_steps: 2
+  surrogate_update_interval: 3
+  surrogate_lr: 0.0002
+  clean_objective_weight: 1.00
+  poison_objective_weight: 1.00
+  device: cuda
+output: { save_dir: "data/processed_oxford_v4/seed_{seed}/poisoned" }
+main_experiment: { attack_type: Attack-BTO-strong, poison_ratio: 0.20 }
+expanded_experiments:
+  - { attack_type: Attack-BTO-strong, poison_ratio: 0.20 }
+  - { attack_type: Attack-BTO-bilevel, poison_ratio: 0.20 }

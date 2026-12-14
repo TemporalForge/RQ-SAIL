@@ -1,0 +1,96 @@
+# HUST v2 external protocol
+data:
+  raw_data_dir: data/raw/other/hust_77
+  processed_data_dir: data/processed_hust_v2
+  battery_ids:
+    - 1-1
+    - 1-2
+    - 1-3
+    - 1-4
+    - 3-1
+    - 3-2
+    - 5-1
+    - 5-2
+    - 7-1
+    - 7-2
+
+dataset_info:
+  dataset_source: HUST
+  dataset_family: HUST
+  default_chemistry: unknown
+  default_operating_condition: unknown
+  battery_metadata:
+    1-1: { chemistry: unknown, operating_condition: dataset_group_1, domain_group: HUST_G1 }
+    1-2: { chemistry: unknown, operating_condition: dataset_group_1, domain_group: HUST_G1 }
+    1-3: { chemistry: unknown, operating_condition: dataset_group_1, domain_group: HUST_G1 }
+    1-4: { chemistry: unknown, operating_condition: dataset_group_1, domain_group: HUST_G1 }
+    3-1: { chemistry: unknown, operating_condition: dataset_group_3, domain_group: HUST_G3 }
+    3-2: { chemistry: unknown, operating_condition: dataset_group_3, domain_group: HUST_G3 }
+    5-1: { chemistry: unknown, operating_condition: dataset_group_5, domain_group: HUST_G5 }
+    5-2: { chemistry: unknown, operating_condition: dataset_group_5, domain_group: HUST_G5 }
+    7-1: { chemistry: unknown, operating_condition: dataset_group_7, domain_group: HUST_G7 }
+    7-2: { chemistry: unknown, operating_condition: dataset_group_7, domain_group: HUST_G7 }
+
+protocol:
+  version: "hust-v2"
+  description: "Conservative cross-group HUST protocol with 2/2 task1 split and 2-cell task2/test domains."
+  task1_split:
+    train_batteries: [1-1, 1-2]
+    old_test_batteries: [1-3, 1-4]
+    val_batteries: [3-1, 3-2]
+    split_method: chronological
+  task2_split:
+    incremental_batteries: [5-1, 5-2]
+    train_ratio: 0.6
+    val_ratio: 0.2
+    holdout_ratio: 0.2
+    split_method: chronological
+  final_test_batteries: [7-1, 7-2]
+
+preprocessing:
+  sequence_length: 100
+  voltage_window:
+    min: 2.5
+    max: 4.2
+  normalization:
+    method: minmax
+    voltage_range: [2.0, 4.5]
+    current_range: [-6.0, 6.0]
+    temperature_range: [10.0, 50.0]
+    temperature_fill_value: 0.5
+  initial_capacity:
+    num_cycles: 3
+  soh:
+    eol_threshold: 0.8
+
+ic_extraction:
+  delta_v_min: 0.004
+  min_points: 20
+  voltage_upper_cutoff: 4.194
+  peak_voltage_min: 2.5
+  peak_voltage_max: 4.2
+  sg_window: 21
+  sg_polyorder: 3
+  fallback_strategy: zero
+
+parsing:
+  min_segment_points: 20
+  status_column: "Status"
+  cycle_column: "Cycle number"
+  current_column: "Current (mA)"
+  voltage_column: "Voltage (V)"
+  capacity_column: "Capacity (mAh)"
+  time_column: "Time (s)"
+  charge_statuses:
+    - "Constant current charge"
+    - "Constant current-constant voltage charge"
+  discharge_status_prefix: "Constant current discharge"
+
+output:
+  save_format: pickle
+  save_metadata: true
+  metadata_files:
+    task1: metadata_task1.pkl
+    task2_clean: metadata_task2_clean.pkl
+    final_test: metadata_final_test.pkl
+

@@ -1,0 +1,38 @@
+experiment:
+  name: task1_baseline_xjtu_v1
+  seed: 42
+
+data:
+  processed_data_dir: data/processed_xjtu_v1
+  task: task1
+  batch_size: 32
+  num_workers: 0
+
+model:
+  config_path: configs/model/modern_tcn.yaml
+
+training:
+  epochs: 100
+  optimizer: { name: adamw, lr: 1.0e-3, weight_decay: 1.0e-4 }
+  scheduler: { name: cosine, warmup_epochs: 5 }
+  loss: { lambda_phys: 0.1, lambda_mono: 0.1, mono_margin: 0.005 }
+
+physics_teacher:
+  input_dim: 2
+  hidden_dims: [64, 32]
+  output_dim: 1
+  activation: relu
+  epochs: 100
+  lr: 1.0e-3
+  freeze_after_training: true
+
+checkpoint:
+  save_dir: results/ckpts/task1_baseline_xjtu_v1
+  save_best_only: true
+  monitor_metric: val_loss
+  mode: min
+
+logging:
+  log_dir: results/logs/task1_baseline_xjtu_v1
+  log_interval: 10
+  tensorboard: true

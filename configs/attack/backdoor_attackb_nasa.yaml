@@ -1,0 +1,37 @@
+# NASA 非 BT 家族攻击配置（Attack-B）
+# 作用：
+# 1. 复用现有代码中的稀疏点触发器 Attack-B，作为与 BT 家族、固定晚窗 Attack-C 不同的另一类对照攻击。
+# 2. 只生成 NASA 主线需要的 Attack-B @ 0.05 / 0.10 / 0.20 poisoned metadata。
+# 3. 输出到独立目录，避免与 BT 家族或 Attack-C 结果混淆。
+experiment:
+  name: backdoor_attackb_nasa
+  seed: 42
+
+attack:
+  name: backdoor_attack
+  target:
+    y_target: 0.90
+    epsilon_asr: 0.01
+  poison_ratios: [0.05, 0.10, 0.20]
+  attack_types:
+    - Attack-B
+
+attack_b_sparse_trigger:
+  num_triggers: 4
+  trigger_position_ratios: [0.72, 0.78, 0.84, 0.90]
+  amplitude: 0.035
+  channel_indices: [0, 1]
+  channel_weights: [1.0, -0.5]
+
+output:
+  save_dir: data/processed/poisoned_attackb_nasa
+
+main_experiment:
+  attack_type: Attack-B
+  poison_ratio: 0.10
+
+expanded_experiments:
+  - attack_type: Attack-B
+    poison_ratio: 0.05
+  - attack_type: Attack-B
+    poison_ratio: 0.20

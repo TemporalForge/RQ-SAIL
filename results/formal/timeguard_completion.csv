@@ -1,0 +1,11 @@
+attack,seed,status
+BT1,42,complete
+BT1,52,complete
+BT1,62,complete
+BT1,72,complete
+BT1,82,complete
+BT2,42,complete
+BT2,52,failed/empty reliable pool
+BT2,62,failed/empty reliable pool
+BT2,72,complete
+BT2,82,complete

@@ -1,0 +1,33 @@
+model:
+  name: ModernTCN
+  variant: simple
+  input_channels: 3
+  sequence_length: 100
+  revin:
+    enabled: true
+    affine: true
+
+  patch:
+    patch_size: 5
+    patch_stride: 1
+
+  encoder:
+    stage_dims: [64, 96, 128]
+    stage_blocks: [2, 2, 2]
+    large_kernels: [11, 9, 7]
+    small_kernels: [5, 5, 3]
+    stage_strides: [1, 1, 1]
+    ffn_ratio: 2.0
+    layer_scale_init_value: 0.001
+    dropout: 0.1
+
+  decoder:
+    hidden_dim: 64
+    output_dim: 1
+
+physics_teacher:
+  name: PhysicsTeacherMLP
+  input_dim: 2
+  hidden_dims: [64, 32]
+  output_dim: 1
+  activation: relu

@@ -1,0 +1,24 @@
+version: v3_candidate6_frozen_20260719
+status: frozen_before_remaining_matr_seed_runs
+resource_contract:
+  trusted_target_labels_required: true
+  final_test_labels_used_for_qualification: false
+  poison_mask_used_for_qualification: false
+  known_trigger_support_used_for_qualification: false
+stress_probe:
+  start_ratios: [0.20, 0.45, 0.70]
+  support_length_ratio: 0.18
+  amplitude: 0.16
+  channel_weights: [1.0, -0.8, 0.4]
+thresholds:
+  maximum_calibration_mae: 0.04
+  minimum_per_position_repair_rate: 0.50
+  minimum_per_position_input_restoration_fraction: 0.50
+  minimum_per_position_tps_restoration_fraction: 0.50
+  declared_risk_budget: 0.20
+  action_rate_margin: 0.05
+notes:
+  - The same attack-agnostic three-position stress bank is used for BT1 and BT2.
+  - All three positions must pass; the true trigger support is never read.
+  - The runtime action-rate veto protects against broad or globally shifted anomalies.
+  - Candidate thresholds were frozen before MATR seeds 52, 62, 72 and 82.

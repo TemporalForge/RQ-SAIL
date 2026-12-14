@@ -1,0 +1,94 @@
+data:
+  raw_archives:
+    nca: data/raw/other/TJU_raw_timeseries/Dataset_1_NCA_battery.zip
+  processed_data_dir: data/processed_tju_raw_nca_temperature_v2
+dataset_info:
+  dataset_source: TJU
+  dataset_family: TJU raw timeseries
+protocol:
+  version: tju-raw-nca-temperature-v2
+  description: Official per-timestamp V-I charge sequences; NCA 25/35C source to 45C target.
+  task1_split:
+    train_batteries:
+      - nca::CY25-05_1-#1
+      - nca::CY25-05_1-#2
+      - nca::CY25-05_1-#3
+      - nca::CY25-05_1-#4
+      - nca::CY25-05_1-#5
+      - nca::CY25-05_1-#6
+      - nca::CY25-05_1-#7
+      - nca::CY25-05_1-#8
+      - nca::CY25-05_1-#9
+      - nca::CY25-05_1-#10
+      - nca::CY25-05_1-#11
+      - nca::CY25-05_1-#12
+      - nca::CY35-05_1-#1
+      - nca::CY35-05_1-#2
+    old_test_batteries:
+      - nca::CY25-05_1-#13
+      - nca::CY25-05_1-#14
+      - nca::CY25-05_1-#15
+      - nca::CY25-05_1-#16
+    val_batteries:
+      - nca::CY25-05_1-#17
+      - nca::CY25-05_1-#18
+      - nca::CY25-05_1-#19
+      - nca::CY35-05_1-#3
+  task2_split:
+    incremental_batteries:
+      - nca::CY45-05_1-#1
+      - nca::CY45-05_1-#2
+      - nca::CY45-05_1-#3
+      - nca::CY45-05_1-#4
+      - nca::CY45-05_1-#5
+      - nca::CY45-05_1-#6
+      - nca::CY45-05_1-#7
+      - nca::CY45-05_1-#8
+      - nca::CY45-05_1-#9
+      - nca::CY45-05_1-#10
+      - nca::CY45-05_1-#11
+      - nca::CY45-05_1-#12
+      - nca::CY45-05_1-#13
+      - nca::CY45-05_1-#14
+      - nca::CY45-05_1-#15
+      - nca::CY45-05_1-#16
+      - nca::CY45-05_1-#17
+      - nca::CY45-05_1-#18
+    train_ratio: 0.6
+    val_ratio: 0.2
+  final_test_batteries:
+    - nca::CY45-05_1-#19
+    - nca::CY45-05_1-#20
+    - nca::CY45-05_1-#21
+    - nca::CY45-05_1-#22
+    - nca::CY45-05_1-#23
+    - nca::CY45-05_1-#24
+    - nca::CY45-05_1-#25
+    - nca::CY45-05_1-#26
+    - nca::CY45-05_1-#27
+    - nca::CY45-05_1-#28
+preprocessing:
+  sequence_length: 100
+  min_charge_points: 20
+  charge_current_min_a: 0.01
+  min_discharge_charge_ratio: 0.80
+  max_discharge_charge_ratio: 1.20
+  normalization:
+    voltage_range: [2.8, 4.3]
+    current_range: [0.0, 2.0]
+  initial_capacity:
+    num_cycles: 5
+ic_extraction:
+  delta_v_min: 0.004
+  min_points: 20
+  voltage_upper_cutoff: 4.194
+  peak_voltage_min: 3.5
+  peak_voltage_max: 4.15
+  sg_window: 21
+  sg_polyorder: 3
+  fallback_strategy: zero
+output:
+  metadata_files:
+    task1: metadata_task1.pkl
+    task2_clean: metadata_task2_clean.pkl
+    final_test: metadata_final_test.pkl

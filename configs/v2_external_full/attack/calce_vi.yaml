@@ -1,0 +1,73 @@
+experiment:
+  name: attack_v2_external_full_calce_vi
+  seed: 42
+data:
+  processed_data_dir: data/processed_calce_qc_vi_v4
+attack:
+  name: backdoor_attack
+  target:
+    y_target: 0.9
+    epsilon_asr: 0.01
+  poison_ratios:
+  - 0.2
+  attack_types:
+  - Attack-BTO-strong
+  - Attack-BTO-bilevel
+attack_bt_optimized_strong:
+  surrogate_checkpoint: results/ckpts/v2_external_full/calce_vi/seed_{seed}/best_model.pth
+  model_config_path: configs/model/modern_tcn_tju_raw_vi.yaml
+  trigger_start_ratio: 0.7
+  pattern_length_ratio: 0.18
+  init_pattern_type: cone
+  channel_indices: &id001
+  - 0
+  - 1
+  channel_weights: &id002
+  - 1.0
+  - -0.8
+  batch_size: 32
+  max_reference_samples: 96
+  l2_weight: 0.001
+  tv_weight: 0.001
+  band_margin: 0.01
+  device: cuda
+  amplitude_max: 0.16
+  init_amplitude: 0.05
+  optimize_epochs: 300
+  lr: 0.08
+  alignment_weight: 0.15
+  band_weight: 0.7
+attack_bt_optimized_bilevel:
+  surrogate_checkpoint: results/ckpts/v2_external_full/calce_vi/seed_{seed}/best_model.pth
+  model_config_path: configs/model/modern_tcn_tju_raw_vi.yaml
+  trigger_start_ratio: 0.7
+  pattern_length_ratio: 0.18
+  init_pattern_type: cone
+  channel_indices: *id001
+  channel_weights: *id002
+  batch_size: 32
+  max_reference_samples: 96
+  l2_weight: 0.001
+  tv_weight: 0.001
+  band_margin: 0.01
+  device: cuda
+  amplitude_max: 0.2
+  init_amplitude: 0.08
+  optimize_epochs: 360
+  lr: 0.05
+  alignment_weight: 0.1
+  band_weight: 0.5
+  joint_surrogate_tuning: true
+  surrogate_inner_steps: 2
+  surrogate_update_interval: 3
+  surrogate_lr: 0.0002
+  clean_objective_weight: 1.0
+  poison_objective_weight: 1.0
+output:
+  save_dir: data/processed_calce_qc_vi_v4/poisoned_v2_external_full/seed_{seed}
+main_experiment:
+  attack_type: Attack-BTO-strong
+  poison_ratio: 0.2
+expanded_experiments:
+- attack_type: Attack-BTO-bilevel
+  poison_ratio: 0.2

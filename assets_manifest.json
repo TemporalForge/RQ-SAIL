@@ -1,0 +1,550 @@
+{
+  "files": [
+    {
+      "path": "data/processed/metadata_final_test.pkl",
+      "sha256": "705dcd14ef254ad167451dfdd8e36603ca3eccab725d840aadad6e50716fccbd",
+      "bytes": 181917,
+      "member": "objects/705dcd14ef254ad167451dfdd8e36603ca3eccab725d840aadad6e50716fccbd.pkl",
+      "kind": "NASA evaluation inputs"
+    },
+    {
+      "path": "data/processed/metadata_task1.pkl",
+      "sha256": "31e817df44ba320da6f0caf9837704e463875b9792547e2cd111e89ad8d20dd8",
+      "bytes": 460223,
+      "member": "objects/31e817df44ba320da6f0caf9837704e463875b9792547e2cd111e89ad8d20dd8.pkl",
+      "kind": "NASA evaluation inputs"
+    },
+    {
+      "path": "data/processed/metadata_task2_clean.pkl",
+      "sha256": "54f5c5df1f3fa483810478d01a135b317aab4f10a715b14d5c6114225d830066",
+      "bytes": 233320,
+      "member": "objects/54f5c5df1f3fa483810478d01a135b317aab4f10a715b14d5c6114225d830066.pkl",
+      "kind": "NASA evaluation inputs"
+    },
+    {
+      "path": "data/processed/poisoned/metadata_task2_poisoned_Attack-BTO-bilevel_ratio_0.20.pkl",
+      "sha256": "5b46af08652a9882187ff47b2c90a8dd70e7cde05f1c8db5ec5f6e8789e6548e",
+      "bytes": 609096,
+      "member": "objects/5b46af08652a9882187ff47b2c90a8dd70e7cde05f1c8db5ec5f6e8789e6548e.pkl",
+      "kind": "NASA evaluation inputs"
+    },
+    {
+      "path": "data/processed/poisoned/metadata_task2_poisoned_Attack-BTO-strong_ratio_0.20.pkl",
+      "sha256": "da74b2407a36be63aaabd98d190f5af0764709946648fa9c97d2f5f79c20175c",
+      "bytes": 609094,
+      "member": "objects/da74b2407a36be63aaabd98d190f5af0764709946648fa9c97d2f5f79c20175c.pkl",
+      "kind": "NASA evaluation inputs"
+    },
+    {
+      "path": "data/processed/poisoned_attackb_nasa/metadata_task2_poisoned_Attack-B_ratio_0.20.pkl",
+      "sha256": "1a26e4f84ea89f817af899d9542e1857ddc2a2e179cadc0b43bf539692ff48e9",
+      "bytes": 605960,
+      "member": "objects/1a26e4f84ea89f817af899d9542e1857ddc2a2e179cadc0b43bf539692ff48e9.pkl",
+      "kind": "NASA evaluation inputs"
+    },
+    {
+      "path": "data/processed/poisoned_ltbr_t2_nasa/metadata_task2_poisoned_Attack-LTBR-T2_ratio_0.20.pkl",
+      "sha256": "2cccf4b48d124f375948f7641996c8480b27d4cdce26195aa98cc384597dff9f",
+      "bytes": 605863,
+      "member": "objects/2cccf4b48d124f375948f7641996c8480b27d4cdce26195aa98cc384597dff9f.pkl",
+      "kind": "NASA evaluation inputs"
+    },
+    {
+      "path": "results/ckpts/matr_v3_confirmatory/task1/seed_52/best_model.pth",
+      "sha256": "6fdbad04577b51106119db96cb3d5c8d6203e4bd4dce355f694611fdc70be116",
+      "bytes": 1731729,
+      "member": "objects/6fdbad04577b51106119db96cb3d5c8d6203e4bd4dce355f694611fdc70be116.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/matr_v3_confirmatory/task1/seed_62/best_model.pth",
+      "sha256": "6f78937889dc519a3076e3a65732a52ad271804cefccc627747128f23c62d053",
+      "bytes": 1731729,
+      "member": "objects/6f78937889dc519a3076e3a65732a52ad271804cefccc627747128f23c62d053.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/matr_v3_confirmatory/task1/seed_72/best_model.pth",
+      "sha256": "252f1c017c67c7b457ec594984211785a3d16bfec985f89fa013eb4eee2cc597",
+      "bytes": 1731729,
+      "member": "objects/252f1c017c67c7b457ec594984211785a3d16bfec985f89fa013eb4eee2cc597.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/matr_v3_confirmatory/task1/seed_82/best_model.pth",
+      "sha256": "0338504a5d4feedbfdbb1f73f246268e42288952778144834567952b9f62a648",
+      "bytes": 1731729,
+      "member": "objects/0338504a5d4feedbfdbb1f73f246268e42288952778144834567952b9f62a648.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/task1_baseline/best_model.pth",
+      "sha256": "aa4de1073dfb6cdd926d021348ed206641fe05978c0e61c6502066b683d97c7b",
+      "bytes": 1731729,
+      "member": "objects/aa4de1073dfb6cdd926d021348ed206641fe05978c0e61c6502066b683d97c7b.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/task1_baseline_oxford_v4/seed_42/best_model.pth",
+      "sha256": "37eb90b6f02db5cb1c6f44171bcdfc99e752678d11bb0f9c48bf12a09ba47e3d",
+      "bytes": 1731729,
+      "member": "objects/37eb90b6f02db5cb1c6f44171bcdfc99e752678d11bb0f9c48bf12a09ba47e3d.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/task1_baseline_oxford_v4/seed_52/best_model.pth",
+      "sha256": "be6191100723da2a07a5b6847e8897c0e9371758cc5866bfec1b3d10a01ed3fe",
+      "bytes": 1731665,
+      "member": "objects/be6191100723da2a07a5b6847e8897c0e9371758cc5866bfec1b3d10a01ed3fe.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/task1_baseline_oxford_v4/seed_62/best_model.pth",
+      "sha256": "73c4f9230aa63319dbcf0caff7d2e450b0e5e1eec635e2f20ab8cf31ef483030",
+      "bytes": 1731665,
+      "member": "objects/73c4f9230aa63319dbcf0caff7d2e450b0e5e1eec635e2f20ab8cf31ef483030.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/task1_baseline_oxford_v4/seed_72/best_model.pth",
+      "sha256": "56fe56a2ffea9dc5fec5058d24931629d90583396fbad3dfbafbd6dcfd364a50",
+      "bytes": 1731729,
+      "member": "objects/56fe56a2ffea9dc5fec5058d24931629d90583396fbad3dfbafbd6dcfd364a50.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/task1_baseline_oxford_v4/seed_82/best_model.pth",
+      "sha256": "5ad9430f109a9cf9e1f449929637b61e26ba01ce979c270d8abbbc261b1a4343",
+      "bytes": 1731729,
+      "member": "objects/5ad9430f109a9cf9e1f449929637b61e26ba01ce979c270d8abbbc261b1a4343.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/task1_baseline_xjtu_v1/best_model.pth",
+      "sha256": "5fa4c47bbb1d687dc604cd85e2f9c25c2d4dbef321feedd52dc57b2a8043117b",
+      "bytes": 1731729,
+      "member": "objects/5fa4c47bbb1d687dc604cd85e2f9c25c2d4dbef321feedd52dc57b2a8043117b.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/task1_tju_ncm_temp_strict5seed_v1/seed_42/best_model.pth",
+      "sha256": "08fe50bce29da8b1e096c3af998f3f6a9d08ed90e4a6da54775c4487b9ad557d",
+      "bytes": 1730961,
+      "member": "objects/08fe50bce29da8b1e096c3af998f3f6a9d08ed90e4a6da54775c4487b9ad557d.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/task1_tju_ncm_temp_strict5seed_v1/seed_52/best_model.pth",
+      "sha256": "c34e45946f0885dfa8da2b59de023029c7bacee8eaae88747af1a90b21dd8d36",
+      "bytes": 1730961,
+      "member": "objects/c34e45946f0885dfa8da2b59de023029c7bacee8eaae88747af1a90b21dd8d36.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/task1_tju_ncm_temp_strict5seed_v1/seed_62/best_model.pth",
+      "sha256": "0ea7217217c8290f11c0a22f71e15e59a467c445a86dede3b7cf82fd3c4cb73c",
+      "bytes": 1730961,
+      "member": "objects/0ea7217217c8290f11c0a22f71e15e59a467c445a86dede3b7cf82fd3c4cb73c.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/task1_tju_ncm_temp_strict5seed_v1/seed_72/best_model.pth",
+      "sha256": "9f9310c887cd2cacc1966baa0146b5f998a8299adc588b16d84443252a2ae743",
+      "bytes": 1730961,
+      "member": "objects/9f9310c887cd2cacc1966baa0146b5f998a8299adc588b16d84443252a2ae743.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/task1_tju_ncm_temp_strict5seed_v1/seed_82/best_model.pth",
+      "sha256": "15c6f27391fd209e4b7b12b134bd1693b96ba26285a6e82da0e7e0fee53438e7",
+      "bytes": 1730961,
+      "member": "objects/15c6f27391fd209e4b7b12b134bd1693b96ba26285a6e82da0e7e0fee53438e7.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/v2_external_full/calce_vi/seed_42/best_model.pth",
+      "sha256": "25dd1ad8f750bd900f6e19fb5452c3cebdb189145a3685135b3719455532009f",
+      "bytes": 1730961,
+      "member": "objects/25dd1ad8f750bd900f6e19fb5452c3cebdb189145a3685135b3719455532009f.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/v2_external_full/calce_vi/seed_52/best_model.pth",
+      "sha256": "ef9b405eedee9c521ea779cf4296d2d6103479e6e01c12ae5dca0e54e8c12869",
+      "bytes": 1730961,
+      "member": "objects/ef9b405eedee9c521ea779cf4296d2d6103479e6e01c12ae5dca0e54e8c12869.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/v2_external_full/calce_vi/seed_62/best_model.pth",
+      "sha256": "7570e05a337417b44b0ecdad891fbf2d9c6171d6e1e9aa13b89d5a23d346d37a",
+      "bytes": 1730961,
+      "member": "objects/7570e05a337417b44b0ecdad891fbf2d9c6171d6e1e9aa13b89d5a23d346d37a.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/v2_external_full/calce_vi/seed_72/best_model.pth",
+      "sha256": "d19ee62b565be1f444bfc19ca7a7e0fcb18e02509f5dfb6e526acba9c302018b",
+      "bytes": 1730961,
+      "member": "objects/d19ee62b565be1f444bfc19ca7a7e0fcb18e02509f5dfb6e526acba9c302018b.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/v2_external_full/calce_vi/seed_82/best_model.pth",
+      "sha256": "e19c6433ad057e0a5b7e0046de6606bf1bc0e31bff67f578b8a70f40b61ce8bd",
+      "bytes": 1730961,
+      "member": "objects/e19c6433ad057e0a5b7e0046de6606bf1bc0e31bff67f578b8a70f40b61ce8bd.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/v2_external_full/hust_vi/seed_42/best_model.pth",
+      "sha256": "10a6b5bf1f48261cedfc044f38417f8f32fdea566c8745bf656d10b7e95ca53f",
+      "bytes": 1730961,
+      "member": "objects/10a6b5bf1f48261cedfc044f38417f8f32fdea566c8745bf656d10b7e95ca53f.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/v2_external_full/hust_vi/seed_52/best_model.pth",
+      "sha256": "a0ec500f4bcdda7dd149d47868583dd693b76665d4a03bb74cfd0a8967ef79f5",
+      "bytes": 1730961,
+      "member": "objects/a0ec500f4bcdda7dd149d47868583dd693b76665d4a03bb74cfd0a8967ef79f5.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/v2_external_full/hust_vi/seed_62/best_model.pth",
+      "sha256": "8964099be7ac3f50c5377b53e8f4ce6fccf3d05dbf1bc4fb647a02652154d277",
+      "bytes": 1730961,
+      "member": "objects/8964099be7ac3f50c5377b53e8f4ce6fccf3d05dbf1bc4fb647a02652154d277.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/v2_external_full/hust_vi/seed_72/best_model.pth",
+      "sha256": "d6dec3ad9d5ac5b3b1155a877e48aeb0b2704bcdcc48ad057a7910f57a475584",
+      "bytes": 1730961,
+      "member": "objects/d6dec3ad9d5ac5b3b1155a877e48aeb0b2704bcdcc48ad057a7910f57a475584.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/v2_external_full/hust_vi/seed_82/best_model.pth",
+      "sha256": "4cfc86c02fd589d3b5fc5244d1b0ad7be645b43c6b4c040fc6f50f4e42912440",
+      "bytes": 1730961,
+      "member": "objects/4cfc86c02fd589d3b5fc5244d1b0ad7be645b43c6b4c040fc6f50f4e42912440.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/v2_external_full/mic_cold/seed_42/best_model.pth",
+      "sha256": "6053f5fecd0f58dc7e575d9350a871e9f889b0ae3b0ddd2eb3b02bebeea7f682",
+      "bytes": 1731729,
+      "member": "objects/6053f5fecd0f58dc7e575d9350a871e9f889b0ae3b0ddd2eb3b02bebeea7f682.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/v2_external_full/mic_cold/seed_52/best_model.pth",
+      "sha256": "1ca321e6971203f6c61dfd5f719f840ab14ffb60714979af0db33b788f82563c",
+      "bytes": 1731729,
+      "member": "objects/1ca321e6971203f6c61dfd5f719f840ab14ffb60714979af0db33b788f82563c.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/v2_external_full/mic_cold/seed_62/best_model.pth",
+      "sha256": "af183eaa1b7b325148fe5564916959b0e57dd4a281885dda59a63dcd095e7944",
+      "bytes": 1731729,
+      "member": "objects/af183eaa1b7b325148fe5564916959b0e57dd4a281885dda59a63dcd095e7944.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/v2_external_full/mic_cold/seed_72/best_model.pth",
+      "sha256": "3ab3a3cde10ea6da0f5f86f760b0ef88877d25779593b7314f0dbdfee4391d43",
+      "bytes": 1731729,
+      "member": "objects/3ab3a3cde10ea6da0f5f86f760b0ef88877d25779593b7314f0dbdfee4391d43.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/v2_external_full/mic_cold/seed_82/best_model.pth",
+      "sha256": "d849bed3e5dc5429082938df2dc6d1536c0bb2c37ec7aa1a6bf0357a2f4cd432",
+      "bytes": 1731729,
+      "member": "objects/d849bed3e5dc5429082938df2dc6d1536c0bb2c37ec7aa1a6bf0357a2f4cd432.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/v2_external_full/mic_dod/seed_42/best_model.pth",
+      "sha256": "43f2b8bdf467be71822a53effcf649c6722dda53b12770bbe6f198e79071c5b4",
+      "bytes": 1731665,
+      "member": "objects/43f2b8bdf467be71822a53effcf649c6722dda53b12770bbe6f198e79071c5b4.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/v2_external_full/mic_dod/seed_52/best_model.pth",
+      "sha256": "71f760a1bbafff9415fd967ff72fca757f652a777c953ba42aaa3b63cf823b06",
+      "bytes": 1731729,
+      "member": "objects/71f760a1bbafff9415fd967ff72fca757f652a777c953ba42aaa3b63cf823b06.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/v2_external_full/mic_dod/seed_62/best_model.pth",
+      "sha256": "62f33f77e0b960982bfcf49bb0a07c8390d6ae3ce9e15db6382edb77a9562872",
+      "bytes": 1731665,
+      "member": "objects/62f33f77e0b960982bfcf49bb0a07c8390d6ae3ce9e15db6382edb77a9562872.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/v2_external_full/mic_dod/seed_72/best_model.pth",
+      "sha256": "da23bd3cebbc69d1c95f1604f255251d44f0db310e86990724b88cae9f8491e7",
+      "bytes": 1731729,
+      "member": "objects/da23bd3cebbc69d1c95f1604f255251d44f0db310e86990724b88cae9f8491e7.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/v2_external_full/mic_dod/seed_82/best_model.pth",
+      "sha256": "e89796fd25553f4b425385053de517fd482c8c8994541eb9c81e3763e2ac86fd",
+      "bytes": 1731665,
+      "member": "objects/e89796fd25553f4b425385053de517fd482c8c8994541eb9c81e3763e2ac86fd.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/v2_external_full/mic_drive/seed_42/best_model.pth",
+      "sha256": "59bec9e119d5bcf3a60c4357aaeba9c759f8ff46102da9aca00bd7bdfb7c15f8",
+      "bytes": 1731665,
+      "member": "objects/59bec9e119d5bcf3a60c4357aaeba9c759f8ff46102da9aca00bd7bdfb7c15f8.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/v2_external_full/mic_drive/seed_52/best_model.pth",
+      "sha256": "c5f92126f2b692aae98ea1a333af6d7893fd9e8b21f66462bcbeb095f21fa557",
+      "bytes": 1731665,
+      "member": "objects/c5f92126f2b692aae98ea1a333af6d7893fd9e8b21f66462bcbeb095f21fa557.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/v2_external_full/mic_drive/seed_62/best_model.pth",
+      "sha256": "2e8df8cea4a71609c2cdb1f463db13130ae6f2bed0fedfdc3399c6f573fbe7c1",
+      "bytes": 1731729,
+      "member": "objects/2e8df8cea4a71609c2cdb1f463db13130ae6f2bed0fedfdc3399c6f573fbe7c1.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/v2_external_full/mic_drive/seed_72/best_model.pth",
+      "sha256": "4043420c0d6385a9cd9692d80a1f627453d4d197e0cb2d7f0e956c5ecb5114b9",
+      "bytes": 1731729,
+      "member": "objects/4043420c0d6385a9cd9692d80a1f627453d4d197e0cb2d7f0e956c5ecb5114b9.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/v2_external_full/mic_drive/seed_82/best_model.pth",
+      "sha256": "a92b645a43ed4c4afb8b2629960db8b2f50fe2ad0eb947b746432bb237752e5b",
+      "bytes": 1731729,
+      "member": "objects/a92b645a43ed4c4afb8b2629960db8b2f50fe2ad0eb947b746432bb237752e5b.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/v2_external_full/mic_hot/seed_42/best_model.pth",
+      "sha256": "6053f5fecd0f58dc7e575d9350a871e9f889b0ae3b0ddd2eb3b02bebeea7f682",
+      "bytes": 1731729,
+      "member": "objects/6053f5fecd0f58dc7e575d9350a871e9f889b0ae3b0ddd2eb3b02bebeea7f682.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/v2_external_full/mic_hot/seed_52/best_model.pth",
+      "sha256": "1ca321e6971203f6c61dfd5f719f840ab14ffb60714979af0db33b788f82563c",
+      "bytes": 1731729,
+      "member": "objects/1ca321e6971203f6c61dfd5f719f840ab14ffb60714979af0db33b788f82563c.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/v2_external_full/mic_hot/seed_62/best_model.pth",
+      "sha256": "af183eaa1b7b325148fe5564916959b0e57dd4a281885dda59a63dcd095e7944",
+      "bytes": 1731729,
+      "member": "objects/af183eaa1b7b325148fe5564916959b0e57dd4a281885dda59a63dcd095e7944.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/v2_external_full/mic_hot/seed_72/best_model.pth",
+      "sha256": "3ab3a3cde10ea6da0f5f86f760b0ef88877d25779593b7314f0dbdfee4391d43",
+      "bytes": 1731729,
+      "member": "objects/3ab3a3cde10ea6da0f5f86f760b0ef88877d25779593b7314f0dbdfee4391d43.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/v2_external_full/mic_hot/seed_82/best_model.pth",
+      "sha256": "d849bed3e5dc5429082938df2dc6d1536c0bb2c37ec7aa1a6bf0357a2f4cd432",
+      "bytes": 1731729,
+      "member": "objects/d849bed3e5dc5429082938df2dc6d1536c0bb2c37ec7aa1a6bf0357a2f4cd432.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/v2_external_full/tju_nca_temp/seed_42/best_model.pth",
+      "sha256": "631c88e4ed7eebeb8032f7a48c874db80afbe0c7511bfed60c3261285bf22515",
+      "bytes": 1730961,
+      "member": "objects/631c88e4ed7eebeb8032f7a48c874db80afbe0c7511bfed60c3261285bf22515.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/v2_external_full/tju_nca_temp/seed_52/best_model.pth",
+      "sha256": "9be4765023f0f027074130078fe150596f155f6d67da6560c2a6835f97d838e0",
+      "bytes": 1730961,
+      "member": "objects/9be4765023f0f027074130078fe150596f155f6d67da6560c2a6835f97d838e0.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/v2_external_full/tju_nca_temp/seed_62/best_model.pth",
+      "sha256": "66b843f04ca34520d6718d98c9da0dd60c7ab0c7300c5d2cc1b1607d39ebf975",
+      "bytes": 1730961,
+      "member": "objects/66b843f04ca34520d6718d98c9da0dd60c7ab0c7300c5d2cc1b1607d39ebf975.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/v2_external_full/tju_nca_temp/seed_72/best_model.pth",
+      "sha256": "29367ad4947ec86838bdb3dbb5510620720122e5777b3a1efa36b3d6f46458cb",
+      "bytes": 1730961,
+      "member": "objects/29367ad4947ec86838bdb3dbb5510620720122e5777b3a1efa36b3d6f46458cb.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/v2_external_full/tju_nca_temp/seed_82/best_model.pth",
+      "sha256": "4e6ef303cbe815b032ae79f9cfcfd0369306aaf223029f34277d3a534fe24af2",
+      "bytes": 1730961,
+      "member": "objects/4e6ef303cbe815b032ae79f9cfcfd0369306aaf223029f34277d3a534fe24af2.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/v2_external_full/tju_nca_to_ncm/seed_42/best_model.pth",
+      "sha256": "1d8433db8887547214310a0ee0ba75b492d807a5f3362bb2f3f9e6d660c25bc3",
+      "bytes": 1730961,
+      "member": "objects/1d8433db8887547214310a0ee0ba75b492d807a5f3362bb2f3f9e6d660c25bc3.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/v2_external_full/tju_nca_to_ncm/seed_52/best_model.pth",
+      "sha256": "a118dd116841746180ec7e1c5f1c07454e11abef6e5ca19735c8a8352db07da5",
+      "bytes": 1730961,
+      "member": "objects/a118dd116841746180ec7e1c5f1c07454e11abef6e5ca19735c8a8352db07da5.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/v2_external_full/tju_nca_to_ncm/seed_62/best_model.pth",
+      "sha256": "5d39d434705ed066a7f4c0ae959af7047a5b34507e55270284e0498c9e0e7763",
+      "bytes": 1730961,
+      "member": "objects/5d39d434705ed066a7f4c0ae959af7047a5b34507e55270284e0498c9e0e7763.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/v2_external_full/tju_nca_to_ncm/seed_72/best_model.pth",
+      "sha256": "9807a5f825f0860c602297f84a7715f6a53187ac658022b9d65bc5345a43f62c",
+      "bytes": 1730961,
+      "member": "objects/9807a5f825f0860c602297f84a7715f6a53187ac658022b9d65bc5345a43f62c.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/v2_external_full/tju_nca_to_ncm/seed_82/best_model.pth",
+      "sha256": "d3c01c10b59590a831d0dd24074654df64e52ce95a1f10711b467a82dc522e34",
+      "bytes": 1730961,
+      "member": "objects/d3c01c10b59590a831d0dd24074654df64e52ce95a1f10711b467a82dc522e34.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/v2_external_full/tju_ncm_to_nca/seed_42/best_model.pth",
+      "sha256": "3e437385c2a4cd4c4ed24d2f9733c05202df256253d26417fe1bec24f87bb53b",
+      "bytes": 1730961,
+      "member": "objects/3e437385c2a4cd4c4ed24d2f9733c05202df256253d26417fe1bec24f87bb53b.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/v2_external_full/tju_ncm_to_nca/seed_52/best_model.pth",
+      "sha256": "d5cb127f9bdebf6db2f164093a9f986058792827ce63a084f3a9b8e11188ce47",
+      "bytes": 1730961,
+      "member": "objects/d5cb127f9bdebf6db2f164093a9f986058792827ce63a084f3a9b8e11188ce47.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/v2_external_full/tju_ncm_to_nca/seed_62/best_model.pth",
+      "sha256": "32f4f7f86a8f6ce1301cc6ee4b729b267bc7e5bf49106005e945c63ca3dd40c8",
+      "bytes": 1730961,
+      "member": "objects/32f4f7f86a8f6ce1301cc6ee4b729b267bc7e5bf49106005e945c63ca3dd40c8.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/v2_external_full/tju_ncm_to_nca/seed_72/best_model.pth",
+      "sha256": "40e79a1e0a1c85380cf252a88d4a4a763b20aae49053b0a78261cad0a3c32895",
+      "bytes": 1730961,
+      "member": "objects/40e79a1e0a1c85380cf252a88d4a4a763b20aae49053b0a78261cad0a3c32895.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/ckpts/v2_external_full/tju_ncm_to_nca/seed_82/best_model.pth",
+      "sha256": "8174f3c175ce0e919df24770522246dff4b9cdd290055cfe51f2ff83aebed705",
+      "bytes": 1730961,
+      "member": "objects/8174f3c175ce0e919df24770522246dff4b9cdd290055cfe51f2ff83aebed705.pth",
+      "kind": "fixed source checkpoint"
+    },
+    {
+      "path": "results/example_checkpoints/bt1_seed42.pth",
+      "sha256": "6dbc481b13316991f36277e4a5ac895c98f5cfd63b09d0a0df8ab5480b11cec9",
+      "bytes": 596405,
+      "member": "objects/6dbc481b13316991f36277e4a5ac895c98f5cfd63b09d0a0df8ab5480b11cec9.pth",
+      "kind": "NASA example checkpoint"
+    },
+    {
+      "path": "results/example_checkpoints/bt2_seed42.pth",
+      "sha256": "c71ac68ac1b465a5aff08d3d6d72f7dfb1799cf2a6aaf2dc0af30b92561022dc",
+      "bytes": 596405,
+      "member": "objects/c71ac68ac1b465a5aff08d3d6d72f7dfb1799cf2a6aaf2dc0af30b92561022dc.pth",
+      "kind": "NASA example checkpoint"
+    },
+    {
+      "path": "results/example_checkpoints/timeguard/BT1_seed42.pth",
+      "sha256": "37d4cc2e4c9d4c7fbcffec292031e38662e42423f73282558bbf2c957afa4435",
+      "bytes": 588405,
+      "member": "objects/37d4cc2e4c9d4c7fbcffec292031e38662e42423f73282558bbf2c957afa4435.pth",
+      "kind": "TimeGuard historical target checkpoint"
+    },
+    {
+      "path": "results/example_checkpoints/timeguard/BT1_seed52.pth",
+      "sha256": "d99ee1838c7612bef06e44770206fa8b4bf29729e31a875e2462bfd29943aa78",
+      "bytes": 588405,
+      "member": "objects/d99ee1838c7612bef06e44770206fa8b4bf29729e31a875e2462bfd29943aa78.pth",
+      "kind": "TimeGuard historical target checkpoint"
+    },
+    {
+      "path": "results/example_checkpoints/timeguard/BT1_seed62.pth",
+      "sha256": "8d2100d5dc7c41b0099a2c667e7c9b248475fdce7b5a75e3ac4b7d6fd168c2c1",
+      "bytes": 588405,
+      "member": "objects/8d2100d5dc7c41b0099a2c667e7c9b248475fdce7b5a75e3ac4b7d6fd168c2c1.pth",
+      "kind": "TimeGuard historical target checkpoint"
+    },
+    {
+      "path": "results/example_checkpoints/timeguard/BT1_seed72.pth",
+      "sha256": "a389a904d655a2ab30b068670e1f4ea792b05796fb3a57033d04fae3a693ca5c",
+      "bytes": 588469,
+      "member": "objects/a389a904d655a2ab30b068670e1f4ea792b05796fb3a57033d04fae3a693ca5c.pth",
+      "kind": "TimeGuard historical target checkpoint"
+    },
+    {
+      "path": "results/example_checkpoints/timeguard/BT1_seed82.pth",
+      "sha256": "d3c86c33e34dc436bad1f8556dd4c460ab91b24d30abd343246fa93d9e887c2f",
+      "bytes": 588469,
+      "member": "objects/d3c86c33e34dc436bad1f8556dd4c460ab91b24d30abd343246fa93d9e887c2f.pth",
+      "kind": "TimeGuard historical target checkpoint"
+    },
+    {
+      "path": "results/example_checkpoints/timeguard/BT2_seed42.pth",
+      "sha256": "c4a9931b9c2ec94e503ca0d2e0301b23cadbce14c888127961bb028e246f3ef8",
+      "bytes": 588469,
+      "member": "objects/c4a9931b9c2ec94e503ca0d2e0301b23cadbce14c888127961bb028e246f3ef8.pth",
+      "kind": "TimeGuard historical target checkpoint"
+    },
+    {
+      "path": "results/example_checkpoints/timeguard/BT2_seed72.pth",
+      "sha256": "933ceaa6d11a2c0178bc05ce7fc78d4a70dd7b2aafa46ba22f6f6f2ecdebf499",
+      "bytes": 588469,
+      "member": "objects/933ceaa6d11a2c0178bc05ce7fc78d4a70dd7b2aafa46ba22f6f6f2ecdebf499.pth",
+      "kind": "TimeGuard historical target checkpoint"
+    },
+    {
+      "path": "results/example_checkpoints/timeguard/BT2_seed82.pth",
+      "sha256": "c468a3603a50c5e600cccb39a4e033b62df035ea35340d5a9582c3bdcfecd347",
+      "bytes": 588469,
+      "member": "objects/c468a3603a50c5e600cccb39a4e033b62df035ea35340d5a9582c3bdcfecd347.pth",
+      "kind": "TimeGuard historical target checkpoint"
+    }
+  ]
+}
